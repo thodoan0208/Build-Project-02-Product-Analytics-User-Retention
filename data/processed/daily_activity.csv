@@ -1,0 +1,911 @@
+date_key,channel_name,platform,active_users
+2026-09-01,Google Ads,Android,21
+2026-09-01,Google Ads,iOS,7
+2026-09-01,Meta Ads,Android,24
+2026-09-01,Meta Ads,iOS,12
+2026-09-01,Organic,Android,12
+2026-09-01,Organic,iOS,5
+2026-09-01,Referral,Android,3
+2026-09-01,Referral,iOS,3
+2026-09-01,TikTok Ads,Android,13
+2026-09-01,TikTok Ads,iOS,15
+2026-09-02,Google Ads,Android,33
+2026-09-02,Google Ads,iOS,13
+2026-09-02,Meta Ads,Android,41
+2026-09-02,Meta Ads,iOS,11
+2026-09-02,Organic,Android,20
+2026-09-02,Organic,iOS,13
+2026-09-02,Referral,Android,10
+2026-09-02,Referral,iOS,3
+2026-09-02,TikTok Ads,Android,25
+2026-09-02,TikTok Ads,iOS,19
+2026-09-03,Google Ads,Android,28
+2026-09-03,Google Ads,iOS,13
+2026-09-03,Meta Ads,Android,28
+2026-09-03,Meta Ads,iOS,18
+2026-09-03,Organic,Android,19
+2026-09-03,Organic,iOS,10
+2026-09-03,Referral,Android,16
+2026-09-03,Referral,iOS,5
+2026-09-03,TikTok Ads,Android,30
+2026-09-03,TikTok Ads,iOS,18
+2026-09-04,Google Ads,Android,36
+2026-09-04,Google Ads,iOS,23
+2026-09-04,Meta Ads,Android,38
+2026-09-04,Meta Ads,iOS,19
+2026-09-04,Organic,Android,28
+2026-09-04,Organic,iOS,8
+2026-09-04,Referral,Android,15
+2026-09-04,Referral,iOS,4
+2026-09-04,TikTok Ads,Android,26
+2026-09-04,TikTok Ads,iOS,18
+2026-09-05,Google Ads,Android,41
+2026-09-05,Google Ads,iOS,25
+2026-09-05,Meta Ads,Android,38
+2026-09-05,Meta Ads,iOS,25
+2026-09-05,Organic,Android,33
+2026-09-05,Organic,iOS,17
+2026-09-05,Referral,Android,20
+2026-09-05,Referral,iOS,9
+2026-09-05,TikTok Ads,Android,26
+2026-09-05,TikTok Ads,iOS,27
+2026-09-06,Google Ads,Android,56
+2026-09-06,Google Ads,iOS,28
+2026-09-06,Meta Ads,Android,36
+2026-09-06,Meta Ads,iOS,30
+2026-09-06,Organic,Android,39
+2026-09-06,Organic,iOS,18
+2026-09-06,Referral,Android,22
+2026-09-06,Referral,iOS,10
+2026-09-06,TikTok Ads,Android,45
+2026-09-06,TikTok Ads,iOS,25
+2026-09-07,Google Ads,Android,52
+2026-09-07,Google Ads,iOS,32
+2026-09-07,Meta Ads,Android,46
+2026-09-07,Meta Ads,iOS,28
+2026-09-07,Organic,Android,48
+2026-09-07,Organic,iOS,21
+2026-09-07,Referral,Android,29
+2026-09-07,Referral,iOS,9
+2026-09-07,TikTok Ads,Android,40
+2026-09-07,TikTok Ads,iOS,17
+2026-09-08,Google Ads,Android,61
+2026-09-08,Google Ads,iOS,34
+2026-09-08,Meta Ads,Android,55
+2026-09-08,Meta Ads,iOS,33
+2026-09-08,Organic,Android,61
+2026-09-08,Organic,iOS,25
+2026-09-08,Referral,Android,27
+2026-09-08,Referral,iOS,12
+2026-09-08,TikTok Ads,Android,46
+2026-09-08,TikTok Ads,iOS,22
+2026-09-09,Google Ads,Android,55
+2026-09-09,Google Ads,iOS,43
+2026-09-09,Meta Ads,Android,59
+2026-09-09,Meta Ads,iOS,39
+2026-09-09,Organic,Android,52
+2026-09-09,Organic,iOS,24
+2026-09-09,Referral,Android,28
+2026-09-09,Referral,iOS,9
+2026-09-09,TikTok Ads,Android,52
+2026-09-09,TikTok Ads,iOS,24
+2026-09-10,Google Ads,Android,62
+2026-09-10,Google Ads,iOS,38
+2026-09-10,Meta Ads,Android,52
+2026-09-10,Meta Ads,iOS,38
+2026-09-10,Organic,Android,43
+2026-09-10,Organic,iOS,22
+2026-09-10,Referral,Android,28
+2026-09-10,Referral,iOS,15
+2026-09-10,TikTok Ads,Android,43
+2026-09-10,TikTok Ads,iOS,42
+2026-09-11,Google Ads,Android,59
+2026-09-11,Google Ads,iOS,44
+2026-09-11,Meta Ads,Android,58
+2026-09-11,Meta Ads,iOS,42
+2026-09-11,Organic,Android,66
+2026-09-11,Organic,iOS,31
+2026-09-11,Referral,Android,25
+2026-09-11,Referral,iOS,13
+2026-09-11,TikTok Ads,Android,54
+2026-09-11,TikTok Ads,iOS,30
+2026-09-12,Google Ads,Android,57
+2026-09-12,Google Ads,iOS,44
+2026-09-12,Meta Ads,Android,63
+2026-09-12,Meta Ads,iOS,39
+2026-09-12,Organic,Android,70
+2026-09-12,Organic,iOS,24
+2026-09-12,Referral,Android,27
+2026-09-12,Referral,iOS,9
+2026-09-12,TikTok Ads,Android,56
+2026-09-12,TikTok Ads,iOS,37
+2026-09-13,Google Ads,Android,72
+2026-09-13,Google Ads,iOS,34
+2026-09-13,Meta Ads,Android,72
+2026-09-13,Meta Ads,iOS,38
+2026-09-13,Organic,Android,80
+2026-09-13,Organic,iOS,20
+2026-09-13,Referral,Android,27
+2026-09-13,Referral,iOS,10
+2026-09-13,TikTok Ads,Android,63
+2026-09-13,TikTok Ads,iOS,46
+2026-09-14,Google Ads,Android,64
+2026-09-14,Google Ads,iOS,40
+2026-09-14,Meta Ads,Android,73
+2026-09-14,Meta Ads,iOS,37
+2026-09-14,Organic,Android,65
+2026-09-14,Organic,iOS,26
+2026-09-14,Referral,Android,35
+2026-09-14,Referral,iOS,13
+2026-09-14,TikTok Ads,Android,59
+2026-09-14,TikTok Ads,iOS,51
+2026-09-15,Google Ads,Android,81
+2026-09-15,Google Ads,iOS,45
+2026-09-15,Meta Ads,Android,65
+2026-09-15,Meta Ads,iOS,40
+2026-09-15,Organic,Android,59
+2026-09-15,Organic,iOS,31
+2026-09-15,Referral,Android,36
+2026-09-15,Referral,iOS,14
+2026-09-15,TikTok Ads,Android,65
+2026-09-15,TikTok Ads,iOS,32
+2026-09-16,Google Ads,Android,81
+2026-09-16,Google Ads,iOS,51
+2026-09-16,Meta Ads,Android,66
+2026-09-16,Meta Ads,iOS,41
+2026-09-16,Organic,Android,67
+2026-09-16,Organic,iOS,34
+2026-09-16,Referral,Android,32
+2026-09-16,Referral,iOS,19
+2026-09-16,TikTok Ads,Android,71
+2026-09-16,TikTok Ads,iOS,34
+2026-09-17,Google Ads,Android,84
+2026-09-17,Google Ads,iOS,55
+2026-09-17,Meta Ads,Android,72
+2026-09-17,Meta Ads,iOS,49
+2026-09-17,Organic,Android,69
+2026-09-17,Organic,iOS,31
+2026-09-17,Referral,Android,36
+2026-09-17,Referral,iOS,17
+2026-09-17,TikTok Ads,Android,83
+2026-09-17,TikTok Ads,iOS,36
+2026-09-18,Google Ads,Android,84
+2026-09-18,Google Ads,iOS,43
+2026-09-18,Meta Ads,Android,74
+2026-09-18,Meta Ads,iOS,44
+2026-09-18,Organic,Android,74
+2026-09-18,Organic,iOS,36
+2026-09-18,Referral,Android,38
+2026-09-18,Referral,iOS,16
+2026-09-18,TikTok Ads,Android,74
+2026-09-18,TikTok Ads,iOS,51
+2026-09-19,Google Ads,Android,90
+2026-09-19,Google Ads,iOS,50
+2026-09-19,Meta Ads,Android,79
+2026-09-19,Meta Ads,iOS,47
+2026-09-19,Organic,Android,75
+2026-09-19,Organic,iOS,36
+2026-09-19,Referral,Android,35
+2026-09-19,Referral,iOS,21
+2026-09-19,TikTok Ads,Android,78
+2026-09-19,TikTok Ads,iOS,41
+2026-09-20,Google Ads,Android,86
+2026-09-20,Google Ads,iOS,53
+2026-09-20,Meta Ads,Android,76
+2026-09-20,Meta Ads,iOS,48
+2026-09-20,Organic,Android,80
+2026-09-20,Organic,iOS,31
+2026-09-20,Referral,Android,37
+2026-09-20,Referral,iOS,14
+2026-09-20,TikTok Ads,Android,64
+2026-09-20,TikTok Ads,iOS,47
+2026-09-21,Google Ads,Android,87
+2026-09-21,Google Ads,iOS,50
+2026-09-21,Meta Ads,Android,81
+2026-09-21,Meta Ads,iOS,37
+2026-09-21,Organic,Android,83
+2026-09-21,Organic,iOS,32
+2026-09-21,Referral,Android,39
+2026-09-21,Referral,iOS,18
+2026-09-21,TikTok Ads,Android,86
+2026-09-21,TikTok Ads,iOS,46
+2026-09-22,Google Ads,Android,104
+2026-09-22,Google Ads,iOS,56
+2026-09-22,Meta Ads,Android,91
+2026-09-22,Meta Ads,iOS,58
+2026-09-22,Organic,Android,82
+2026-09-22,Organic,iOS,32
+2026-09-22,Referral,Android,40
+2026-09-22,Referral,iOS,21
+2026-09-22,TikTok Ads,Android,76
+2026-09-22,TikTok Ads,iOS,63
+2026-09-23,Google Ads,Android,90
+2026-09-23,Google Ads,iOS,62
+2026-09-23,Meta Ads,Android,87
+2026-09-23,Meta Ads,iOS,65
+2026-09-23,Organic,Android,70
+2026-09-23,Organic,iOS,43
+2026-09-23,Referral,Android,43
+2026-09-23,Referral,iOS,19
+2026-09-23,TikTok Ads,Android,85
+2026-09-23,TikTok Ads,iOS,48
+2026-09-24,Google Ads,Android,102
+2026-09-24,Google Ads,iOS,52
+2026-09-24,Meta Ads,Android,83
+2026-09-24,Meta Ads,iOS,62
+2026-09-24,Organic,Android,100
+2026-09-24,Organic,iOS,40
+2026-09-24,Referral,Android,43
+2026-09-24,Referral,iOS,17
+2026-09-24,TikTok Ads,Android,80
+2026-09-24,TikTok Ads,iOS,54
+2026-09-25,Google Ads,Android,101
+2026-09-25,Google Ads,iOS,49
+2026-09-25,Meta Ads,Android,111
+2026-09-25,Meta Ads,iOS,65
+2026-09-25,Organic,Android,80
+2026-09-25,Organic,iOS,44
+2026-09-25,Referral,Android,46
+2026-09-25,Referral,iOS,21
+2026-09-25,TikTok Ads,Android,80
+2026-09-25,TikTok Ads,iOS,43
+2026-09-26,Google Ads,Android,110
+2026-09-26,Google Ads,iOS,51
+2026-09-26,Meta Ads,Android,92
+2026-09-26,Meta Ads,iOS,52
+2026-09-26,Organic,Android,89
+2026-09-26,Organic,iOS,42
+2026-09-26,Referral,Android,43
+2026-09-26,Referral,iOS,31
+2026-09-26,TikTok Ads,Android,85
+2026-09-26,TikTok Ads,iOS,61
+2026-09-27,Google Ads,Android,100
+2026-09-27,Google Ads,iOS,68
+2026-09-27,Meta Ads,Android,96
+2026-09-27,Meta Ads,iOS,68
+2026-09-27,Organic,Android,90
+2026-09-27,Organic,iOS,37
+2026-09-27,Referral,Android,46
+2026-09-27,Referral,iOS,34
+2026-09-27,TikTok Ads,Android,102
+2026-09-27,TikTok Ads,iOS,60
+2026-09-28,Google Ads,Android,124
+2026-09-28,Google Ads,iOS,69
+2026-09-28,Meta Ads,Android,99
+2026-09-28,Meta Ads,iOS,56
+2026-09-28,Organic,Android,101
+2026-09-28,Organic,iOS,39
+2026-09-28,Referral,Android,37
+2026-09-28,Referral,iOS,16
+2026-09-28,TikTok Ads,Android,100
+2026-09-28,TikTok Ads,iOS,56
+2026-09-29,Google Ads,Android,102
+2026-09-29,Google Ads,iOS,53
+2026-09-29,Meta Ads,Android,95
+2026-09-29,Meta Ads,iOS,53
+2026-09-29,Organic,Android,98
+2026-09-29,Organic,iOS,42
+2026-09-29,Referral,Android,49
+2026-09-29,Referral,iOS,23
+2026-09-29,TikTok Ads,Android,105
+2026-09-29,TikTok Ads,iOS,55
+2026-09-30,Google Ads,Android,115
+2026-09-30,Google Ads,iOS,74
+2026-09-30,Meta Ads,Android,92
+2026-09-30,Meta Ads,iOS,54
+2026-09-30,Organic,Android,95
+2026-09-30,Organic,iOS,41
+2026-09-30,Referral,Android,42
+2026-09-30,Referral,iOS,22
+2026-09-30,TikTok Ads,Android,82
+2026-09-30,TikTok Ads,iOS,60
+2026-10-01,Google Ads,Android,129
+2026-10-01,Google Ads,iOS,65
+2026-10-01,Meta Ads,Android,105
+2026-10-01,Meta Ads,iOS,70
+2026-10-01,Organic,Android,98
+2026-10-01,Organic,iOS,44
+2026-10-01,Referral,Android,51
+2026-10-01,Referral,iOS,22
+2026-10-01,TikTok Ads,Android,103
+2026-10-01,TikTok Ads,iOS,49
+2026-10-02,Google Ads,Android,131
+2026-10-02,Google Ads,iOS,60
+2026-10-02,Meta Ads,Android,98
+2026-10-02,Meta Ads,iOS,58
+2026-10-02,Organic,Android,95
+2026-10-02,Organic,iOS,45
+2026-10-02,Referral,Android,42
+2026-10-02,Referral,iOS,32
+2026-10-02,TikTok Ads,Android,108
+2026-10-02,TikTok Ads,iOS,65
+2026-10-03,Google Ads,Android,124
+2026-10-03,Google Ads,iOS,69
+2026-10-03,Meta Ads,Android,117
+2026-10-03,Meta Ads,iOS,68
+2026-10-03,Organic,Android,92
+2026-10-03,Organic,iOS,49
+2026-10-03,Referral,Android,46
+2026-10-03,Referral,iOS,20
+2026-10-03,TikTok Ads,Android,111
+2026-10-03,TikTok Ads,iOS,50
+2026-10-04,Google Ads,Android,125
+2026-10-04,Google Ads,iOS,61
+2026-10-04,Meta Ads,Android,111
+2026-10-04,Meta Ads,iOS,70
+2026-10-04,Organic,Android,92
+2026-10-04,Organic,iOS,49
+2026-10-04,Referral,Android,42
+2026-10-04,Referral,iOS,21
+2026-10-04,TikTok Ads,Android,108
+2026-10-04,TikTok Ads,iOS,58
+2026-10-05,Google Ads,Android,126
+2026-10-05,Google Ads,iOS,69
+2026-10-05,Meta Ads,Android,109
+2026-10-05,Meta Ads,iOS,74
+2026-10-05,Organic,Android,105
+2026-10-05,Organic,iOS,60
+2026-10-05,Referral,Android,48
+2026-10-05,Referral,iOS,29
+2026-10-05,TikTok Ads,Android,84
+2026-10-05,TikTok Ads,iOS,53
+2026-10-06,Google Ads,Android,127
+2026-10-06,Google Ads,iOS,76
+2026-10-06,Meta Ads,Android,129
+2026-10-06,Meta Ads,iOS,65
+2026-10-06,Organic,Android,95
+2026-10-06,Organic,iOS,53
+2026-10-06,Referral,Android,40
+2026-10-06,Referral,iOS,27
+2026-10-06,TikTok Ads,Android,92
+2026-10-06,TikTok Ads,iOS,58
+2026-10-07,Google Ads,Android,119
+2026-10-07,Google Ads,iOS,62
+2026-10-07,Meta Ads,Android,112
+2026-10-07,Meta Ads,iOS,80
+2026-10-07,Organic,Android,120
+2026-10-07,Organic,iOS,52
+2026-10-07,Referral,Android,49
+2026-10-07,Referral,iOS,16
+2026-10-07,TikTok Ads,Android,115
+2026-10-07,TikTok Ads,iOS,55
+2026-10-08,Google Ads,Android,143
+2026-10-08,Google Ads,iOS,70
+2026-10-08,Meta Ads,Android,127
+2026-10-08,Meta Ads,iOS,93
+2026-10-08,Organic,Android,108
+2026-10-08,Organic,iOS,51
+2026-10-08,Referral,Android,46
+2026-10-08,Referral,iOS,18
+2026-10-08,TikTok Ads,Android,105
+2026-10-08,TikTok Ads,iOS,66
+2026-10-09,Google Ads,Android,118
+2026-10-09,Google Ads,iOS,66
+2026-10-09,Meta Ads,Android,134
+2026-10-09,Meta Ads,iOS,80
+2026-10-09,Organic,Android,110
+2026-10-09,Organic,iOS,60
+2026-10-09,Referral,Android,54
+2026-10-09,Referral,iOS,30
+2026-10-09,TikTok Ads,Android,86
+2026-10-09,TikTok Ads,iOS,63
+2026-10-10,Google Ads,Android,151
+2026-10-10,Google Ads,iOS,68
+2026-10-10,Meta Ads,Android,122
+2026-10-10,Meta Ads,iOS,64
+2026-10-10,Organic,Android,110
+2026-10-10,Organic,iOS,57
+2026-10-10,Referral,Android,44
+2026-10-10,Referral,iOS,28
+2026-10-10,TikTok Ads,Android,91
+2026-10-10,TikTok Ads,iOS,58
+2026-10-11,Google Ads,Android,109
+2026-10-11,Google Ads,iOS,70
+2026-10-11,Meta Ads,Android,125
+2026-10-11,Meta Ads,iOS,79
+2026-10-11,Organic,Android,122
+2026-10-11,Organic,iOS,56
+2026-10-11,Referral,Android,60
+2026-10-11,Referral,iOS,21
+2026-10-11,TikTok Ads,Android,103
+2026-10-11,TikTok Ads,iOS,61
+2026-10-12,Google Ads,Android,127
+2026-10-12,Google Ads,iOS,81
+2026-10-12,Meta Ads,Android,121
+2026-10-12,Meta Ads,iOS,93
+2026-10-12,Organic,Android,116
+2026-10-12,Organic,iOS,38
+2026-10-12,Referral,Android,59
+2026-10-12,Referral,iOS,27
+2026-10-12,TikTok Ads,Android,114
+2026-10-12,TikTok Ads,iOS,61
+2026-10-13,Google Ads,Android,128
+2026-10-13,Google Ads,iOS,92
+2026-10-13,Meta Ads,Android,105
+2026-10-13,Meta Ads,iOS,83
+2026-10-13,Organic,Android,116
+2026-10-13,Organic,iOS,59
+2026-10-13,Referral,Android,51
+2026-10-13,Referral,iOS,32
+2026-10-13,TikTok Ads,Android,118
+2026-10-13,TikTok Ads,iOS,55
+2026-10-14,Google Ads,Android,141
+2026-10-14,Google Ads,iOS,87
+2026-10-14,Meta Ads,Android,121
+2026-10-14,Meta Ads,iOS,75
+2026-10-14,Organic,Android,130
+2026-10-14,Organic,iOS,55
+2026-10-14,Referral,Android,53
+2026-10-14,Referral,iOS,38
+2026-10-14,TikTok Ads,Android,123
+2026-10-14,TikTok Ads,iOS,70
+2026-10-15,Google Ads,Android,138
+2026-10-15,Google Ads,iOS,90
+2026-10-15,Meta Ads,Android,127
+2026-10-15,Meta Ads,iOS,96
+2026-10-15,Organic,Android,111
+2026-10-15,Organic,iOS,69
+2026-10-15,Referral,Android,48
+2026-10-15,Referral,iOS,29
+2026-10-15,TikTok Ads,Android,115
+2026-10-15,TikTok Ads,iOS,54
+2026-10-16,Google Ads,Android,127
+2026-10-16,Google Ads,iOS,90
+2026-10-16,Meta Ads,Android,119
+2026-10-16,Meta Ads,iOS,92
+2026-10-16,Organic,Android,134
+2026-10-16,Organic,iOS,59
+2026-10-16,Referral,Android,61
+2026-10-16,Referral,iOS,32
+2026-10-16,TikTok Ads,Android,126
+2026-10-16,TikTok Ads,iOS,80
+2026-10-17,Google Ads,Android,141
+2026-10-17,Google Ads,iOS,74
+2026-10-17,Meta Ads,Android,123
+2026-10-17,Meta Ads,iOS,97
+2026-10-17,Organic,Android,138
+2026-10-17,Organic,iOS,61
+2026-10-17,Referral,Android,72
+2026-10-17,Referral,iOS,28
+2026-10-17,TikTok Ads,Android,143
+2026-10-17,TikTok Ads,iOS,63
+2026-10-18,Google Ads,Android,132
+2026-10-18,Google Ads,iOS,77
+2026-10-18,Meta Ads,Android,147
+2026-10-18,Meta Ads,iOS,92
+2026-10-18,Organic,Android,128
+2026-10-18,Organic,iOS,71
+2026-10-18,Referral,Android,55
+2026-10-18,Referral,iOS,29
+2026-10-18,TikTok Ads,Android,115
+2026-10-18,TikTok Ads,iOS,72
+2026-10-19,Google Ads,Android,141
+2026-10-19,Google Ads,iOS,88
+2026-10-19,Meta Ads,Android,130
+2026-10-19,Meta Ads,iOS,100
+2026-10-19,Organic,Android,124
+2026-10-19,Organic,iOS,56
+2026-10-19,Referral,Android,58
+2026-10-19,Referral,iOS,25
+2026-10-19,TikTok Ads,Android,118
+2026-10-19,TikTok Ads,iOS,65
+2026-10-20,Google Ads,Android,156
+2026-10-20,Google Ads,iOS,90
+2026-10-20,Meta Ads,Android,138
+2026-10-20,Meta Ads,iOS,88
+2026-10-20,Organic,Android,124
+2026-10-20,Organic,iOS,66
+2026-10-20,Referral,Android,60
+2026-10-20,Referral,iOS,30
+2026-10-20,TikTok Ads,Android,99
+2026-10-20,TikTok Ads,iOS,73
+2026-10-21,Google Ads,Android,141
+2026-10-21,Google Ads,iOS,90
+2026-10-21,Meta Ads,Android,147
+2026-10-21,Meta Ads,iOS,88
+2026-10-21,Organic,Android,121
+2026-10-21,Organic,iOS,72
+2026-10-21,Referral,Android,58
+2026-10-21,Referral,iOS,28
+2026-10-21,TikTok Ads,Android,121
+2026-10-21,TikTok Ads,iOS,73
+2026-10-22,Google Ads,Android,145
+2026-10-22,Google Ads,iOS,97
+2026-10-22,Meta Ads,Android,145
+2026-10-22,Meta Ads,iOS,101
+2026-10-22,Organic,Android,155
+2026-10-22,Organic,iOS,64
+2026-10-22,Referral,Android,54
+2026-10-22,Referral,iOS,38
+2026-10-22,TikTok Ads,Android,123
+2026-10-22,TikTok Ads,iOS,83
+2026-10-23,Google Ads,Android,157
+2026-10-23,Google Ads,iOS,100
+2026-10-23,Meta Ads,Android,146
+2026-10-23,Meta Ads,iOS,88
+2026-10-23,Organic,Android,150
+2026-10-23,Organic,iOS,62
+2026-10-23,Referral,Android,48
+2026-10-23,Referral,iOS,34
+2026-10-23,TikTok Ads,Android,139
+2026-10-23,TikTok Ads,iOS,81
+2026-10-24,Google Ads,Android,163
+2026-10-24,Google Ads,iOS,92
+2026-10-24,Meta Ads,Android,135
+2026-10-24,Meta Ads,iOS,89
+2026-10-24,Organic,Android,136
+2026-10-24,Organic,iOS,68
+2026-10-24,Referral,Android,55
+2026-10-24,Referral,iOS,27
+2026-10-24,TikTok Ads,Android,126
+2026-10-24,TikTok Ads,iOS,67
+2026-10-25,Google Ads,Android,159
+2026-10-25,Google Ads,iOS,95
+2026-10-25,Meta Ads,Android,143
+2026-10-25,Meta Ads,iOS,102
+2026-10-25,Organic,Android,149
+2026-10-25,Organic,iOS,71
+2026-10-25,Referral,Android,48
+2026-10-25,Referral,iOS,28
+2026-10-25,TikTok Ads,Android,145
+2026-10-25,TikTok Ads,iOS,94
+2026-10-26,Google Ads,Android,149
+2026-10-26,Google Ads,iOS,86
+2026-10-26,Meta Ads,Android,135
+2026-10-26,Meta Ads,iOS,96
+2026-10-26,Organic,Android,122
+2026-10-26,Organic,iOS,67
+2026-10-26,Referral,Android,58
+2026-10-26,Referral,iOS,23
+2026-10-26,TikTok Ads,Android,144
+2026-10-26,TikTok Ads,iOS,77
+2026-10-27,Google Ads,Android,159
+2026-10-27,Google Ads,iOS,85
+2026-10-27,Meta Ads,Android,123
+2026-10-27,Meta Ads,iOS,105
+2026-10-27,Organic,Android,128
+2026-10-27,Organic,iOS,79
+2026-10-27,Referral,Android,58
+2026-10-27,Referral,iOS,35
+2026-10-27,TikTok Ads,Android,140
+2026-10-27,TikTok Ads,iOS,74
+2026-10-28,Google Ads,Android,176
+2026-10-28,Google Ads,iOS,92
+2026-10-28,Meta Ads,Android,148
+2026-10-28,Meta Ads,iOS,103
+2026-10-28,Organic,Android,127
+2026-10-28,Organic,iOS,77
+2026-10-28,Referral,Android,57
+2026-10-28,Referral,iOS,37
+2026-10-28,TikTok Ads,Android,137
+2026-10-28,TikTok Ads,iOS,87
+2026-10-29,Google Ads,Android,174
+2026-10-29,Google Ads,iOS,104
+2026-10-29,Meta Ads,Android,146
+2026-10-29,Meta Ads,iOS,99
+2026-10-29,Organic,Android,145
+2026-10-29,Organic,iOS,78
+2026-10-29,Referral,Android,58
+2026-10-29,Referral,iOS,43
+2026-10-29,TikTok Ads,Android,136
+2026-10-29,TikTok Ads,iOS,78
+2026-10-30,Google Ads,Android,147
+2026-10-30,Google Ads,iOS,90
+2026-10-30,Meta Ads,Android,148
+2026-10-30,Meta Ads,iOS,109
+2026-10-30,Organic,Android,144
+2026-10-30,Organic,iOS,76
+2026-10-30,Referral,Android,44
+2026-10-30,Referral,iOS,41
+2026-10-30,TikTok Ads,Android,142
+2026-10-30,TikTok Ads,iOS,81
+2026-10-31,Google Ads,Android,152
+2026-10-31,Google Ads,iOS,90
+2026-10-31,Meta Ads,Android,135
+2026-10-31,Meta Ads,iOS,102
+2026-10-31,Organic,Android,152
+2026-10-31,Organic,iOS,82
+2026-10-31,Referral,Android,59
+2026-10-31,Referral,iOS,41
+2026-10-31,TikTok Ads,Android,141
+2026-10-31,TikTok Ads,iOS,58
+2026-11-01,Google Ads,Android,197
+2026-11-01,Google Ads,iOS,95
+2026-11-01,Meta Ads,Android,147
+2026-11-01,Meta Ads,iOS,87
+2026-11-01,Organic,Android,136
+2026-11-01,Organic,iOS,84
+2026-11-01,Referral,Android,63
+2026-11-01,Referral,iOS,32
+2026-11-01,TikTok Ads,Android,145
+2026-11-01,TikTok Ads,iOS,79
+2026-11-02,Google Ads,Android,175
+2026-11-02,Google Ads,iOS,105
+2026-11-02,Meta Ads,Android,150
+2026-11-02,Meta Ads,iOS,108
+2026-11-02,Organic,Android,138
+2026-11-02,Organic,iOS,70
+2026-11-02,Referral,Android,68
+2026-11-02,Referral,iOS,42
+2026-11-02,TikTok Ads,Android,157
+2026-11-02,TikTok Ads,iOS,78
+2026-11-03,Google Ads,Android,154
+2026-11-03,Google Ads,iOS,89
+2026-11-03,Meta Ads,Android,152
+2026-11-03,Meta Ads,iOS,118
+2026-11-03,Organic,Android,161
+2026-11-03,Organic,iOS,82
+2026-11-03,Referral,Android,64
+2026-11-03,Referral,iOS,46
+2026-11-03,TikTok Ads,Android,138
+2026-11-03,TikTok Ads,iOS,92
+2026-11-04,Google Ads,Android,190
+2026-11-04,Google Ads,iOS,106
+2026-11-04,Meta Ads,Android,133
+2026-11-04,Meta Ads,iOS,99
+2026-11-04,Organic,Android,154
+2026-11-04,Organic,iOS,78
+2026-11-04,Referral,Android,61
+2026-11-04,Referral,iOS,31
+2026-11-04,TikTok Ads,Android,144
+2026-11-04,TikTok Ads,iOS,88
+2026-11-05,Google Ads,Android,203
+2026-11-05,Google Ads,iOS,80
+2026-11-05,Meta Ads,Android,137
+2026-11-05,Meta Ads,iOS,105
+2026-11-05,Organic,Android,134
+2026-11-05,Organic,iOS,78
+2026-11-05,Referral,Android,71
+2026-11-05,Referral,iOS,36
+2026-11-05,TikTok Ads,Android,152
+2026-11-05,TikTok Ads,iOS,95
+2026-11-06,Google Ads,Android,186
+2026-11-06,Google Ads,iOS,93
+2026-11-06,Meta Ads,Android,160
+2026-11-06,Meta Ads,iOS,83
+2026-11-06,Organic,Android,152
+2026-11-06,Organic,iOS,80
+2026-11-06,Referral,Android,69
+2026-11-06,Referral,iOS,34
+2026-11-06,TikTok Ads,Android,158
+2026-11-06,TikTok Ads,iOS,79
+2026-11-07,Google Ads,Android,191
+2026-11-07,Google Ads,iOS,92
+2026-11-07,Meta Ads,Android,151
+2026-11-07,Meta Ads,iOS,91
+2026-11-07,Organic,Android,146
+2026-11-07,Organic,iOS,75
+2026-11-07,Referral,Android,53
+2026-11-07,Referral,iOS,35
+2026-11-07,TikTok Ads,Android,146
+2026-11-07,TikTok Ads,iOS,98
+2026-11-08,Google Ads,Android,195
+2026-11-08,Google Ads,iOS,90
+2026-11-08,Meta Ads,Android,167
+2026-11-08,Meta Ads,iOS,94
+2026-11-08,Organic,Android,150
+2026-11-08,Organic,iOS,71
+2026-11-08,Referral,Android,62
+2026-11-08,Referral,iOS,34
+2026-11-08,TikTok Ads,Android,160
+2026-11-08,TikTok Ads,iOS,95
+2026-11-09,Google Ads,Android,189
+2026-11-09,Google Ads,iOS,107
+2026-11-09,Meta Ads,Android,170
+2026-11-09,Meta Ads,iOS,90
+2026-11-09,Organic,Android,141
+2026-11-09,Organic,iOS,85
+2026-11-09,Referral,Android,58
+2026-11-09,Referral,iOS,44
+2026-11-09,TikTok Ads,Android,138
+2026-11-09,TikTok Ads,iOS,94
+2026-11-10,Google Ads,Android,169
+2026-11-10,Google Ads,iOS,96
+2026-11-10,Meta Ads,Android,162
+2026-11-10,Meta Ads,iOS,108
+2026-11-10,Organic,Android,155
+2026-11-10,Organic,iOS,78
+2026-11-10,Referral,Android,72
+2026-11-10,Referral,iOS,46
+2026-11-10,TikTok Ads,Android,142
+2026-11-10,TikTok Ads,iOS,87
+2026-11-11,Google Ads,Android,188
+2026-11-11,Google Ads,iOS,93
+2026-11-11,Meta Ads,Android,160
+2026-11-11,Meta Ads,iOS,108
+2026-11-11,Organic,Android,148
+2026-11-11,Organic,iOS,82
+2026-11-11,Referral,Android,63
+2026-11-11,Referral,iOS,46
+2026-11-11,TikTok Ads,Android,142
+2026-11-11,TikTok Ads,iOS,79
+2026-11-12,Google Ads,Android,193
+2026-11-12,Google Ads,iOS,87
+2026-11-12,Meta Ads,Android,159
+2026-11-12,Meta Ads,iOS,105
+2026-11-12,Organic,Android,115
+2026-11-12,Organic,iOS,69
+2026-11-12,Referral,Android,83
+2026-11-12,Referral,iOS,35
+2026-11-12,TikTok Ads,Android,134
+2026-11-12,TikTok Ads,iOS,88
+2026-11-13,Google Ads,Android,188
+2026-11-13,Google Ads,iOS,94
+2026-11-13,Meta Ads,Android,162
+2026-11-13,Meta Ads,iOS,97
+2026-11-13,Organic,Android,146
+2026-11-13,Organic,iOS,100
+2026-11-13,Referral,Android,69
+2026-11-13,Referral,iOS,51
+2026-11-13,TikTok Ads,Android,145
+2026-11-13,TikTok Ads,iOS,82
+2026-11-14,Google Ads,Android,212
+2026-11-14,Google Ads,iOS,100
+2026-11-14,Meta Ads,Android,168
+2026-11-14,Meta Ads,iOS,92
+2026-11-14,Organic,Android,155
+2026-11-14,Organic,iOS,78
+2026-11-14,Referral,Android,78
+2026-11-14,Referral,iOS,40
+2026-11-14,TikTok Ads,Android,144
+2026-11-14,TikTok Ads,iOS,85
+2026-11-15,Google Ads,Android,196
+2026-11-15,Google Ads,iOS,108
+2026-11-15,Meta Ads,Android,181
+2026-11-15,Meta Ads,iOS,110
+2026-11-15,Organic,Android,160
+2026-11-15,Organic,iOS,88
+2026-11-15,Referral,Android,58
+2026-11-15,Referral,iOS,40
+2026-11-15,TikTok Ads,Android,168
+2026-11-15,TikTok Ads,iOS,105
+2026-11-16,Google Ads,Android,185
+2026-11-16,Google Ads,iOS,91
+2026-11-16,Meta Ads,Android,169
+2026-11-16,Meta Ads,iOS,98
+2026-11-16,Organic,Android,141
+2026-11-16,Organic,iOS,95
+2026-11-16,Referral,Android,65
+2026-11-16,Referral,iOS,35
+2026-11-16,TikTok Ads,Android,157
+2026-11-16,TikTok Ads,iOS,89
+2026-11-17,Google Ads,Android,184
+2026-11-17,Google Ads,iOS,88
+2026-11-17,Meta Ads,Android,170
+2026-11-17,Meta Ads,iOS,94
+2026-11-17,Organic,Android,152
+2026-11-17,Organic,iOS,88
+2026-11-17,Referral,Android,44
+2026-11-17,Referral,iOS,40
+2026-11-17,TikTok Ads,Android,160
+2026-11-17,TikTok Ads,iOS,87
+2026-11-18,Google Ads,Android,185
+2026-11-18,Google Ads,iOS,109
+2026-11-18,Meta Ads,Android,169
+2026-11-18,Meta Ads,iOS,109
+2026-11-18,Organic,Android,147
+2026-11-18,Organic,iOS,92
+2026-11-18,Referral,Android,74
+2026-11-18,Referral,iOS,31
+2026-11-18,TikTok Ads,Android,144
+2026-11-18,TikTok Ads,iOS,98
+2026-11-19,Google Ads,Android,195
+2026-11-19,Google Ads,iOS,94
+2026-11-19,Meta Ads,Android,167
+2026-11-19,Meta Ads,iOS,111
+2026-11-19,Organic,Android,127
+2026-11-19,Organic,iOS,86
+2026-11-19,Referral,Android,83
+2026-11-19,Referral,iOS,43
+2026-11-19,TikTok Ads,Android,170
+2026-11-19,TikTok Ads,iOS,97
+2026-11-20,Google Ads,Android,175
+2026-11-20,Google Ads,iOS,113
+2026-11-20,Meta Ads,Android,168
+2026-11-20,Meta Ads,iOS,115
+2026-11-20,Organic,Android,139
+2026-11-20,Organic,iOS,85
+2026-11-20,Referral,Android,69
+2026-11-20,Referral,iOS,38
+2026-11-20,TikTok Ads,Android,170
+2026-11-20,TikTok Ads,iOS,92
+2026-11-21,Google Ads,Android,193
+2026-11-21,Google Ads,iOS,101
+2026-11-21,Meta Ads,Android,166
+2026-11-21,Meta Ads,iOS,125
+2026-11-21,Organic,Android,147
+2026-11-21,Organic,iOS,101
+2026-11-21,Referral,Android,77
+2026-11-21,Referral,iOS,35
+2026-11-21,TikTok Ads,Android,144
+2026-11-21,TikTok Ads,iOS,81
+2026-11-22,Google Ads,Android,180
+2026-11-22,Google Ads,iOS,89
+2026-11-22,Meta Ads,Android,179
+2026-11-22,Meta Ads,iOS,120
+2026-11-22,Organic,Android,148
+2026-11-22,Organic,iOS,82
+2026-11-22,Referral,Android,81
+2026-11-22,Referral,iOS,32
+2026-11-22,TikTok Ads,Android,130
+2026-11-22,TikTok Ads,iOS,91
+2026-11-23,Google Ads,Android,179
+2026-11-23,Google Ads,iOS,87
+2026-11-23,Meta Ads,Android,159
+2026-11-23,Meta Ads,iOS,100
+2026-11-23,Organic,Android,118
+2026-11-23,Organic,iOS,74
+2026-11-23,Referral,Android,72
+2026-11-23,Referral,iOS,41
+2026-11-23,TikTok Ads,Android,138
+2026-11-23,TikTok Ads,iOS,104
+2026-11-24,Google Ads,Android,187
+2026-11-24,Google Ads,iOS,100
+2026-11-24,Meta Ads,Android,176
+2026-11-24,Meta Ads,iOS,97
+2026-11-24,Organic,Android,145
+2026-11-24,Organic,iOS,86
+2026-11-24,Referral,Android,69
+2026-11-24,Referral,iOS,48
+2026-11-24,TikTok Ads,Android,131
+2026-11-24,TikTok Ads,iOS,88
+2026-11-25,Google Ads,Android,203
+2026-11-25,Google Ads,iOS,105
+2026-11-25,Meta Ads,Android,170
+2026-11-25,Meta Ads,iOS,95
+2026-11-25,Organic,Android,131
+2026-11-25,Organic,iOS,104
+2026-11-25,Referral,Android,73
+2026-11-25,Referral,iOS,34
+2026-11-25,TikTok Ads,Android,147
+2026-11-25,TikTok Ads,iOS,99
+2026-11-26,Google Ads,Android,177
+2026-11-26,Google Ads,iOS,122
+2026-11-26,Meta Ads,Android,163
+2026-11-26,Meta Ads,iOS,83
+2026-11-26,Organic,Android,144
+2026-11-26,Organic,iOS,99
+2026-11-26,Referral,Android,80
+2026-11-26,Referral,iOS,45
+2026-11-26,TikTok Ads,Android,162
+2026-11-26,TikTok Ads,iOS,78
+2026-11-27,Google Ads,Android,197
+2026-11-27,Google Ads,iOS,127
+2026-11-27,Meta Ads,Android,183
+2026-11-27,Meta Ads,iOS,103
+2026-11-27,Organic,Android,158
+2026-11-27,Organic,iOS,93
+2026-11-27,Referral,Android,71
+2026-11-27,Referral,iOS,37
+2026-11-27,TikTok Ads,Android,144
+2026-11-27,TikTok Ads,iOS,90
+2026-11-28,Google Ads,Android,197
+2026-11-28,Google Ads,iOS,112
+2026-11-28,Meta Ads,Android,185
+2026-11-28,Meta Ads,iOS,98
+2026-11-28,Organic,Android,125
+2026-11-28,Organic,iOS,79
+2026-11-28,Referral,Android,73
+2026-11-28,Referral,iOS,36
+2026-11-28,TikTok Ads,Android,141
+2026-11-28,TikTok Ads,iOS,99
+2026-11-29,Google Ads,Android,179
+2026-11-29,Google Ads,iOS,110
+2026-11-29,Meta Ads,Android,141
+2026-11-29,Meta Ads,iOS,106
+2026-11-29,Organic,Android,126
+2026-11-29,Organic,iOS,75
+2026-11-29,Referral,Android,60
+2026-11-29,Referral,iOS,38
+2026-11-29,TikTok Ads,Android,165
+2026-11-29,TikTok Ads,iOS,95
+2026-11-30,Google Ads,Android,208
+2026-11-30,Google Ads,iOS,123
+2026-11-30,Meta Ads,Android,144
+2026-11-30,Meta Ads,iOS,95
+2026-11-30,Organic,Android,123
+2026-11-30,Organic,iOS,93
+2026-11-30,Referral,Android,87
+2026-11-30,Referral,iOS,36
+2026-11-30,TikTok Ads,Android,161
+2026-11-30,TikTok Ads,iOS,68

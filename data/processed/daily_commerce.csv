@@ -1,0 +1,1540 @@
+date_key,channel_name,platform,transaction_type,transactions,gross_cents,refund_cents,net_cents
+2026-09-02,Google Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-09-02,Organic,Android,one_time_purchase,1,199,0,199
+2026-09-03,TikTok Ads,iOS,one_time_purchase,1,199,199,0
+2026-09-04,Meta Ads,Android,one_time_purchase,1,499,0,499
+2026-09-04,TikTok Ads,Android,one_time_purchase,1,1299,0,1299
+2026-09-05,TikTok Ads,Android,one_time_purchase,1,199,0,199
+2026-09-05,TikTok Ads,iOS,one_time_purchase,1,499,0,499
+2026-09-06,Google Ads,iOS,one_time_purchase,1,499,0,499
+2026-09-06,Meta Ads,Android,one_time_purchase,2,1498,0,1498
+2026-09-06,Organic,Android,one_time_purchase,1,199,0,199
+2026-09-07,Google Ads,Android,one_time_purchase,1,499,0,499
+2026-09-07,TikTok Ads,iOS,one_time_purchase,1,499,0,499
+2026-09-08,Google Ads,Android,one_time_purchase,1,199,0,199
+2026-09-08,Google Ads,Android,subscription_initial,6,4194,699,3495
+2026-09-08,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-09-08,Meta Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-09-08,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-09-08,Organic,Android,subscription_initial,3,2097,0,2097
+2026-09-08,Organic,iOS,one_time_purchase,1,499,0,499
+2026-09-08,TikTok Ads,iOS,subscription_initial,2,1998,0,1998
+2026-09-09,Google Ads,Android,one_time_purchase,1,199,0,199
+2026-09-09,Google Ads,Android,subscription_initial,2,1398,0,1398
+2026-09-09,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-09-09,Meta Ads,Android,one_time_purchase,1,499,0,499
+2026-09-09,Meta Ads,Android,subscription_initial,3,2097,0,2097
+2026-09-09,Meta Ads,iOS,one_time_purchase,1,499,0,499
+2026-09-09,Organic,Android,subscription_initial,1,699,0,699
+2026-09-09,Organic,iOS,one_time_purchase,1,199,0,199
+2026-09-09,Organic,iOS,subscription_initial,1,999,0,999
+2026-09-09,Referral,Android,subscription_initial,1,699,0,699
+2026-09-09,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-09-10,Google Ads,Android,subscription_initial,4,2796,0,2796
+2026-09-10,Google Ads,iOS,subscription_initial,2,1998,0,1998
+2026-09-10,Meta Ads,Android,one_time_purchase,1,199,0,199
+2026-09-10,Meta Ads,iOS,one_time_purchase,2,1798,0,1798
+2026-09-10,Organic,Android,subscription_initial,3,2097,0,2097
+2026-09-10,Organic,iOS,one_time_purchase,2,1498,0,1498
+2026-09-10,Referral,Android,subscription_initial,1,699,0,699
+2026-09-10,Referral,iOS,subscription_initial,1,999,0,999
+2026-09-10,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-09-11,Google Ads,Android,one_time_purchase,2,998,499,499
+2026-09-11,Google Ads,Android,subscription_initial,2,1398,0,1398
+2026-09-11,Google Ads,iOS,one_time_purchase,1,499,0,499
+2026-09-11,Google Ads,iOS,subscription_initial,4,3996,0,3996
+2026-09-11,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-09-11,Meta Ads,iOS,subscription_initial,2,1998,0,1998
+2026-09-11,Organic,Android,one_time_purchase,1,499,0,499
+2026-09-11,Organic,Android,subscription_initial,2,1398,0,1398
+2026-09-11,Organic,iOS,subscription_initial,2,1998,0,1998
+2026-09-11,TikTok Ads,Android,subscription_initial,3,2097,0,2097
+2026-09-11,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-09-12,Google Ads,Android,one_time_purchase,3,1997,0,1997
+2026-09-12,Google Ads,Android,subscription_initial,3,2097,0,2097
+2026-09-12,Google Ads,iOS,one_time_purchase,1,199,0,199
+2026-09-12,Google Ads,iOS,subscription_initial,2,1998,0,1998
+2026-09-12,Meta Ads,Android,one_time_purchase,1,1299,0,1299
+2026-09-12,Meta Ads,iOS,one_time_purchase,1,499,0,499
+2026-09-12,Meta Ads,iOS,subscription_initial,2,1998,0,1998
+2026-09-12,Organic,Android,one_time_purchase,1,1299,0,1299
+2026-09-12,Organic,Android,subscription_initial,2,1398,0,1398
+2026-09-12,Organic,iOS,subscription_initial,1,999,0,999
+2026-09-12,Referral,Android,one_time_purchase,2,2598,0,2598
+2026-09-12,Referral,Android,subscription_initial,2,1398,0,1398
+2026-09-12,Referral,iOS,subscription_initial,1,999,0,999
+2026-09-12,TikTok Ads,Android,one_time_purchase,2,1798,499,1299
+2026-09-12,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-09-12,TikTok Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-09-13,Google Ads,Android,subscription_initial,3,2097,0,2097
+2026-09-13,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-09-13,Meta Ads,Android,one_time_purchase,1,199,0,199
+2026-09-13,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-09-13,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-09-13,Organic,Android,one_time_purchase,1,199,0,199
+2026-09-13,Organic,Android,subscription_initial,2,1398,0,1398
+2026-09-13,Organic,iOS,subscription_initial,2,1998,0,1998
+2026-09-13,Referral,Android,subscription_initial,2,1398,0,1398
+2026-09-13,Referral,iOS,subscription_initial,1,999,999,0
+2026-09-13,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-09-14,Google Ads,Android,one_time_purchase,2,1498,0,1498
+2026-09-14,Google Ads,Android,subscription_initial,2,1398,0,1398
+2026-09-14,Meta Ads,Android,one_time_purchase,1,499,0,499
+2026-09-14,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-09-14,Organic,Android,subscription_initial,5,3495,0,3495
+2026-09-14,Organic,iOS,one_time_purchase,1,499,0,499
+2026-09-14,Organic,iOS,subscription_initial,2,1998,0,1998
+2026-09-14,Referral,Android,subscription_initial,1,699,0,699
+2026-09-14,Referral,iOS,subscription_initial,2,1998,0,1998
+2026-09-15,Google Ads,Android,subscription_initial,3,2097,0,2097
+2026-09-15,Google Ads,iOS,subscription_initial,2,1998,0,1998
+2026-09-15,Meta Ads,Android,one_time_purchase,2,398,0,398
+2026-09-15,Meta Ads,Android,subscription_initial,4,2796,0,2796
+2026-09-15,Meta Ads,iOS,one_time_purchase,1,499,0,499
+2026-09-15,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-09-15,Organic,Android,one_time_purchase,1,499,0,499
+2026-09-15,Organic,Android,subscription_initial,5,3495,0,3495
+2026-09-15,Organic,iOS,one_time_purchase,1,1299,1299,0
+2026-09-15,Organic,iOS,subscription_initial,2,1998,999,999
+2026-09-15,Referral,Android,one_time_purchase,1,1299,0,1299
+2026-09-16,Google Ads,Android,one_time_purchase,3,3097,0,3097
+2026-09-16,Google Ads,Android,subscription_initial,1,699,0,699
+2026-09-16,Google Ads,iOS,subscription_initial,5,4995,0,4995
+2026-09-16,Meta Ads,Android,one_time_purchase,1,199,0,199
+2026-09-16,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-09-16,Meta Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-09-16,Meta Ads,iOS,subscription_initial,3,2997,0,2997
+2026-09-16,Organic,Android,subscription_initial,3,2097,0,2097
+2026-09-16,Organic,iOS,one_time_purchase,1,499,0,499
+2026-09-16,Referral,Android,subscription_initial,2,1398,0,1398
+2026-09-16,TikTok Ads,Android,one_time_purchase,1,199,0,199
+2026-09-16,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-09-16,TikTok Ads,iOS,one_time_purchase,2,1498,0,1498
+2026-09-17,Google Ads,Android,subscription_initial,1,699,0,699
+2026-09-17,Google Ads,iOS,one_time_purchase,1,499,0,499
+2026-09-17,Google Ads,iOS,subscription_initial,4,3996,0,3996
+2026-09-17,Meta Ads,Android,one_time_purchase,2,1498,199,1299
+2026-09-17,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-09-17,Organic,Android,one_time_purchase,1,1299,0,1299
+2026-09-17,Organic,Android,subscription_initial,2,1398,0,1398
+2026-09-17,Organic,iOS,subscription_initial,4,3996,0,3996
+2026-09-17,TikTok Ads,iOS,one_time_purchase,1,199,0,199
+2026-09-17,TikTok Ads,iOS,subscription_initial,4,3996,0,3996
+2026-09-18,Google Ads,Android,one_time_purchase,1,199,0,199
+2026-09-18,Google Ads,Android,subscription_initial,1,699,0,699
+2026-09-18,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-09-18,Meta Ads,Android,one_time_purchase,2,698,0,698
+2026-09-18,Meta Ads,iOS,one_time_purchase,2,698,0,698
+2026-09-18,Meta Ads,iOS,subscription_initial,3,2997,0,2997
+2026-09-18,Organic,Android,one_time_purchase,2,1798,0,1798
+2026-09-18,Organic,Android,subscription_initial,2,1398,0,1398
+2026-09-18,Organic,iOS,subscription_initial,2,1998,0,1998
+2026-09-18,Referral,Android,subscription_initial,1,699,0,699
+2026-09-18,TikTok Ads,Android,one_time_purchase,2,398,0,398
+2026-09-18,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-09-18,TikTok Ads,iOS,one_time_purchase,2,1498,0,1498
+2026-09-18,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-09-19,Google Ads,iOS,subscription_initial,2,1998,0,1998
+2026-09-19,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-09-19,Meta Ads,iOS,subscription_initial,2,1998,0,1998
+2026-09-19,Organic,Android,one_time_purchase,1,1299,0,1299
+2026-09-19,Organic,Android,subscription_initial,1,699,0,699
+2026-09-19,TikTok Ads,iOS,one_time_purchase,1,199,0,199
+2026-09-19,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-09-20,Google Ads,Android,one_time_purchase,1,1299,0,1299
+2026-09-20,Google Ads,Android,subscription_initial,3,2097,0,2097
+2026-09-20,Google Ads,iOS,subscription_initial,3,2997,0,2997
+2026-09-20,Meta Ads,Android,one_time_purchase,1,1299,0,1299
+2026-09-20,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-09-20,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-09-20,Organic,Android,one_time_purchase,1,199,0,199
+2026-09-20,Organic,Android,subscription_initial,2,1398,0,1398
+2026-09-20,Referral,Android,subscription_initial,3,2097,0,2097
+2026-09-20,Referral,iOS,subscription_initial,1,999,0,999
+2026-09-20,TikTok Ads,Android,one_time_purchase,2,1798,0,1798
+2026-09-20,TikTok Ads,Android,subscription_initial,3,2097,0,2097
+2026-09-20,TikTok Ads,iOS,one_time_purchase,2,398,0,398
+2026-09-21,Google Ads,Android,one_time_purchase,1,1299,0,1299
+2026-09-21,Google Ads,Android,subscription_initial,4,2796,0,2796
+2026-09-21,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-09-21,Meta Ads,Android,one_time_purchase,2,1498,0,1498
+2026-09-21,Meta Ads,Android,subscription_initial,3,2097,0,2097
+2026-09-21,Meta Ads,iOS,one_time_purchase,1,199,0,199
+2026-09-21,Organic,Android,subscription_initial,1,699,0,699
+2026-09-21,Organic,iOS,subscription_initial,1,999,999,0
+2026-09-21,Referral,Android,one_time_purchase,1,1299,0,1299
+2026-09-21,Referral,Android,subscription_initial,2,1398,0,1398
+2026-09-21,Referral,iOS,subscription_initial,1,999,0,999
+2026-09-21,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-09-21,TikTok Ads,iOS,subscription_initial,2,1998,999,999
+2026-09-22,Google Ads,Android,one_time_purchase,2,398,199,199
+2026-09-22,Google Ads,Android,subscription_initial,4,2796,699,2097
+2026-09-22,Google Ads,iOS,one_time_purchase,2,1798,0,1798
+2026-09-22,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-09-22,Meta Ads,Android,one_time_purchase,1,199,0,199
+2026-09-22,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-09-22,Meta Ads,iOS,subscription_initial,3,2997,0,2997
+2026-09-22,Organic,Android,one_time_purchase,1,499,0,499
+2026-09-22,Organic,Android,subscription_initial,1,699,0,699
+2026-09-22,Organic,iOS,one_time_purchase,2,998,0,998
+2026-09-22,Organic,iOS,subscription_initial,1,999,0,999
+2026-09-22,Referral,Android,subscription_initial,2,1398,0,1398
+2026-09-22,Referral,iOS,subscription_initial,1,999,0,999
+2026-09-22,TikTok Ads,Android,one_time_purchase,1,499,0,499
+2026-09-22,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-09-22,TikTok Ads,iOS,one_time_purchase,2,1498,0,1498
+2026-09-22,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-09-23,Google Ads,Android,one_time_purchase,3,1197,0,1197
+2026-09-23,Google Ads,Android,subscription_initial,4,2796,699,2097
+2026-09-23,Google Ads,iOS,one_time_purchase,2,698,0,698
+2026-09-23,Meta Ads,Android,one_time_purchase,2,398,0,398
+2026-09-23,Meta Ads,Android,subscription_initial,1,699,699,0
+2026-09-23,Meta Ads,iOS,one_time_purchase,2,1498,0,1498
+2026-09-23,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-09-23,Organic,Android,subscription_initial,2,1398,0,1398
+2026-09-23,Organic,iOS,one_time_purchase,1,1299,0,1299
+2026-09-23,Organic,iOS,subscription_initial,2,1998,0,1998
+2026-09-23,Referral,iOS,one_time_purchase,1,199,0,199
+2026-09-23,TikTok Ads,Android,one_time_purchase,1,199,0,199
+2026-09-23,TikTok Ads,Android,subscription_initial,2,1398,699,699
+2026-09-23,TikTok Ads,iOS,one_time_purchase,1,199,0,199
+2026-09-24,Google Ads,Android,one_time_purchase,2,398,0,398
+2026-09-24,Google Ads,Android,subscription_initial,2,1398,0,1398
+2026-09-24,Google Ads,iOS,one_time_purchase,1,499,0,499
+2026-09-24,Google Ads,iOS,subscription_initial,2,1998,0,1998
+2026-09-24,Meta Ads,Android,one_time_purchase,1,499,0,499
+2026-09-24,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-09-24,Organic,Android,one_time_purchase,1,499,0,499
+2026-09-24,Organic,Android,subscription_initial,4,2796,699,2097
+2026-09-24,Organic,iOS,one_time_purchase,1,1299,0,1299
+2026-09-24,Organic,iOS,subscription_initial,1,999,0,999
+2026-09-24,Referral,iOS,subscription_initial,1,999,0,999
+2026-09-24,TikTok Ads,Android,one_time_purchase,2,1498,0,1498
+2026-09-25,Google Ads,Android,one_time_purchase,3,1997,0,1997
+2026-09-25,Google Ads,Android,subscription_initial,3,2097,0,2097
+2026-09-25,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-09-25,Meta Ads,Android,one_time_purchase,4,1696,0,1696
+2026-09-25,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-09-25,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-09-25,Organic,Android,one_time_purchase,2,1798,0,1798
+2026-09-25,Organic,Android,subscription_initial,1,699,0,699
+2026-09-25,Referral,Android,one_time_purchase,2,1498,0,1498
+2026-09-25,Referral,Android,subscription_initial,1,699,0,699
+2026-09-25,Referral,iOS,one_time_purchase,1,499,0,499
+2026-09-25,TikTok Ads,Android,one_time_purchase,2,998,0,998
+2026-09-25,TikTok Ads,iOS,subscription_initial,2,1998,0,1998
+2026-09-26,Google Ads,Android,one_time_purchase,2,1798,0,1798
+2026-09-26,Google Ads,Android,subscription_initial,4,2796,0,2796
+2026-09-26,Google Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-09-26,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-09-26,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-09-26,Organic,Android,one_time_purchase,1,499,0,499
+2026-09-26,Organic,Android,subscription_initial,4,2796,0,2796
+2026-09-26,Organic,iOS,subscription_initial,1,999,0,999
+2026-09-26,Referral,iOS,subscription_initial,2,1998,0,1998
+2026-09-26,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-09-27,Google Ads,Android,one_time_purchase,2,1498,0,1498
+2026-09-27,Google Ads,Android,subscription_initial,4,2796,0,2796
+2026-09-27,Google Ads,iOS,one_time_purchase,2,698,0,698
+2026-09-27,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-09-27,Meta Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-09-27,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-09-27,Organic,Android,one_time_purchase,4,2196,0,2196
+2026-09-27,Organic,Android,subscription_initial,2,1398,0,1398
+2026-09-27,Referral,Android,one_time_purchase,2,698,0,698
+2026-09-27,Referral,Android,subscription_initial,1,699,0,699
+2026-09-27,Referral,iOS,subscription_initial,1,999,0,999
+2026-09-27,TikTok Ads,Android,one_time_purchase,1,1299,0,1299
+2026-09-27,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-09-28,Google Ads,Android,one_time_purchase,1,1299,1299,0
+2026-09-28,Google Ads,Android,subscription_initial,2,1398,0,1398
+2026-09-28,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-09-28,Meta Ads,Android,one_time_purchase,1,199,0,199
+2026-09-28,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-09-28,Meta Ads,iOS,one_time_purchase,2,1498,0,1498
+2026-09-28,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-09-28,Organic,Android,one_time_purchase,1,499,0,499
+2026-09-28,Organic,Android,subscription_initial,2,1398,0,1398
+2026-09-28,Organic,iOS,subscription_initial,1,999,0,999
+2026-09-28,Referral,Android,subscription_initial,2,1398,0,1398
+2026-09-28,TikTok Ads,Android,one_time_purchase,1,199,0,199
+2026-09-28,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-09-28,TikTok Ads,iOS,one_time_purchase,2,998,0,998
+2026-09-29,Google Ads,Android,one_time_purchase,2,998,0,998
+2026-09-29,Google Ads,Android,subscription_initial,2,1398,0,1398
+2026-09-29,Google Ads,iOS,one_time_purchase,1,499,0,499
+2026-09-29,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-09-29,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-09-29,Organic,Android,one_time_purchase,3,1697,0,1697
+2026-09-29,Organic,Android,subscription_initial,1,699,0,699
+2026-09-29,Organic,iOS,one_time_purchase,3,1197,0,1197
+2026-09-29,Referral,Android,subscription_initial,1,699,0,699
+2026-09-29,TikTok Ads,Android,one_time_purchase,2,698,0,698
+2026-09-29,TikTok Ads,iOS,one_time_purchase,1,199,0,199
+2026-09-29,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-09-30,Google Ads,Android,one_time_purchase,3,1697,199,1498
+2026-09-30,Google Ads,Android,subscription_initial,1,699,0,699
+2026-09-30,Google Ads,iOS,subscription_initial,3,2997,999,1998
+2026-09-30,Meta Ads,Android,one_time_purchase,1,1299,0,1299
+2026-09-30,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-09-30,Organic,Android,one_time_purchase,1,1299,0,1299
+2026-09-30,Organic,Android,subscription_initial,2,1398,0,1398
+2026-09-30,Organic,iOS,subscription_initial,4,3996,0,3996
+2026-09-30,Referral,Android,one_time_purchase,2,1498,0,1498
+2026-09-30,Referral,iOS,subscription_initial,2,1998,0,1998
+2026-09-30,TikTok Ads,Android,one_time_purchase,1,499,0,499
+2026-09-30,TikTok Ads,iOS,one_time_purchase,1,499,0,499
+2026-10-01,Google Ads,Android,one_time_purchase,3,1697,0,1697
+2026-10-01,Google Ads,Android,subscription_initial,3,2097,0,2097
+2026-10-01,Google Ads,iOS,one_time_purchase,1,199,0,199
+2026-10-01,Meta Ads,Android,one_time_purchase,2,1798,0,1798
+2026-10-01,Meta Ads,Android,subscription_initial,3,2097,0,2097
+2026-10-01,Meta Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-10-01,Meta Ads,iOS,subscription_initial,2,1998,999,999
+2026-10-01,Organic,Android,one_time_purchase,2,698,0,698
+2026-10-01,Organic,Android,subscription_initial,1,699,0,699
+2026-10-01,Organic,iOS,one_time_purchase,2,698,0,698
+2026-10-01,Referral,Android,one_time_purchase,1,499,0,499
+2026-10-01,Referral,Android,subscription_initial,2,1398,0,1398
+2026-10-01,Referral,iOS,one_time_purchase,1,499,0,499
+2026-10-01,Referral,iOS,subscription_initial,2,1998,0,1998
+2026-10-01,TikTok Ads,Android,one_time_purchase,2,698,0,698
+2026-10-01,TikTok Ads,iOS,subscription_initial,2,1998,0,1998
+2026-10-02,Google Ads,Android,one_time_purchase,3,897,698,199
+2026-10-02,Google Ads,Android,subscription_initial,1,699,0,699
+2026-10-02,Google Ads,iOS,subscription_initial,1,999,999,0
+2026-10-02,Meta Ads,Android,one_time_purchase,1,199,0,199
+2026-10-02,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-02,Meta Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-10-02,Organic,Android,one_time_purchase,2,398,0,398
+2026-10-02,Organic,Android,subscription_initial,3,2097,0,2097
+2026-10-02,Organic,iOS,one_time_purchase,1,1299,0,1299
+2026-10-02,Organic,iOS,subscription_initial,3,2997,0,2997
+2026-10-02,Referral,Android,subscription_initial,3,2097,699,1398
+2026-10-02,Referral,iOS,one_time_purchase,1,499,0,499
+2026-10-02,Referral,iOS,subscription_initial,1,999,0,999
+2026-10-02,TikTok Ads,Android,one_time_purchase,1,1299,1299,0
+2026-10-02,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-10-02,TikTok Ads,iOS,one_time_purchase,1,499,0,499
+2026-10-03,Google Ads,Android,one_time_purchase,1,1299,0,1299
+2026-10-03,Google Ads,Android,subscription_initial,3,2097,0,2097
+2026-10-03,Google Ads,iOS,one_time_purchase,1,199,0,199
+2026-10-03,Meta Ads,Android,one_time_purchase,1,199,0,199
+2026-10-03,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-03,Meta Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-10-03,Meta Ads,iOS,subscription_initial,2,1998,0,1998
+2026-10-03,Organic,Android,subscription_initial,2,1398,0,1398
+2026-10-03,Organic,iOS,one_time_purchase,1,1299,0,1299
+2026-10-03,TikTok Ads,Android,one_time_purchase,1,199,0,199
+2026-10-03,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-03,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-10-04,Google Ads,Android,one_time_purchase,2,2598,0,2598
+2026-10-04,Google Ads,Android,subscription_initial,1,699,0,699
+2026-10-04,Google Ads,iOS,one_time_purchase,2,698,0,698
+2026-10-04,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-10-04,Meta Ads,Android,one_time_purchase,1,199,0,199
+2026-10-04,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-10-04,Meta Ads,iOS,one_time_purchase,3,2297,0,2297
+2026-10-04,Meta Ads,iOS,subscription_initial,2,1998,0,1998
+2026-10-04,Organic,Android,subscription_initial,3,2097,0,2097
+2026-10-04,Organic,iOS,subscription_initial,1,999,0,999
+2026-10-04,TikTok Ads,Android,one_time_purchase,2,1498,0,1498
+2026-10-04,TikTok Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-10-05,Google Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-05,Google Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-10-05,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-10-05,Meta Ads,Android,one_time_purchase,1,1299,0,1299
+2026-10-05,Meta Ads,iOS,one_time_purchase,4,2196,0,2196
+2026-10-05,Organic,Android,one_time_purchase,1,199,0,199
+2026-10-05,Organic,Android,subscription_initial,5,3495,0,3495
+2026-10-05,Organic,iOS,subscription_initial,2,1998,0,1998
+2026-10-05,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-05,TikTok Ads,iOS,one_time_purchase,1,199,0,199
+2026-10-06,Google Ads,Android,one_time_purchase,2,1798,0,1798
+2026-10-06,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-10-06,Meta Ads,Android,one_time_purchase,3,1997,0,1997
+2026-10-06,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-06,Meta Ads,iOS,one_time_purchase,2,1498,0,1498
+2026-10-06,Organic,Android,one_time_purchase,1,1299,0,1299
+2026-10-06,Organic,Android,subscription_initial,3,2097,0,2097
+2026-10-06,Organic,iOS,one_time_purchase,1,199,0,199
+2026-10-06,Organic,iOS,subscription_initial,2,1998,0,1998
+2026-10-06,Referral,Android,one_time_purchase,1,1299,0,1299
+2026-10-06,Referral,Android,subscription_initial,1,699,0,699
+2026-10-06,Referral,iOS,subscription_initial,1,999,0,999
+2026-10-06,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-10-06,TikTok Ads,iOS,one_time_purchase,1,199,0,199
+2026-10-07,Google Ads,Android,one_time_purchase,4,2996,0,2996
+2026-10-07,Google Ads,Android,subscription_initial,4,2796,0,2796
+2026-10-07,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-10-07,Meta Ads,Android,one_time_purchase,1,199,0,199
+2026-10-07,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-07,Meta Ads,iOS,one_time_purchase,5,4895,0,4895
+2026-10-07,Organic,Android,subscription_initial,3,2097,0,2097
+2026-10-07,Organic,iOS,one_time_purchase,2,1798,0,1798
+2026-10-07,Organic,iOS,subscription_initial,2,1998,0,1998
+2026-10-07,Referral,Android,subscription_initial,1,699,0,699
+2026-10-07,Referral,iOS,subscription_initial,1,999,0,999
+2026-10-07,TikTok Ads,Android,one_time_purchase,1,199,0,199
+2026-10-07,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-10-07,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-10-08,Google Ads,Android,one_time_purchase,1,1299,0,1299
+2026-10-08,Google Ads,Android,subscription_initial,3,2097,0,2097
+2026-10-08,Google Ads,Android,subscription_renewal,4,2796,0,2796
+2026-10-08,Google Ads,iOS,subscription_initial,2,1998,0,1998
+2026-10-08,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-10-08,Meta Ads,Android,subscription_renewal,1,699,0,699
+2026-10-08,Meta Ads,iOS,one_time_purchase,4,3296,0,3296
+2026-10-08,Organic,Android,one_time_purchase,1,499,0,499
+2026-10-08,Organic,Android,subscription_initial,2,1398,0,1398
+2026-10-08,Organic,Android,subscription_renewal,2,1398,0,1398
+2026-10-08,Organic,iOS,one_time_purchase,2,698,0,698
+2026-10-08,Organic,iOS,subscription_initial,1,999,0,999
+2026-10-08,Referral,Android,subscription_initial,1,699,0,699
+2026-10-08,Referral,iOS,subscription_initial,1,999,0,999
+2026-10-08,TikTok Ads,Android,one_time_purchase,1,199,0,199
+2026-10-08,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-08,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-10-08,TikTok Ads,iOS,subscription_renewal,1,999,0,999
+2026-10-09,Google Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-09,Google Ads,Android,subscription_renewal,1,699,0,699
+2026-10-09,Google Ads,iOS,one_time_purchase,3,1997,0,1997
+2026-10-09,Google Ads,iOS,subscription_renewal,1,999,0,999
+2026-10-09,Meta Ads,Android,one_time_purchase,3,1497,499,998
+2026-10-09,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-09,Meta Ads,Android,subscription_renewal,3,2097,1398,699
+2026-10-09,Meta Ads,iOS,one_time_purchase,2,1798,0,1798
+2026-10-09,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-10-09,Organic,Android,one_time_purchase,4,4396,0,4396
+2026-10-09,Organic,Android,subscription_initial,1,699,0,699
+2026-10-09,Organic,Android,subscription_renewal,1,699,0,699
+2026-10-09,Organic,iOS,subscription_initial,1,999,0,999
+2026-10-09,Referral,Android,one_time_purchase,3,2297,0,2297
+2026-10-09,Referral,Android,subscription_renewal,1,699,0,699
+2026-10-09,TikTok Ads,Android,one_time_purchase,2,2598,0,2598
+2026-10-09,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-10-09,TikTok Ads,Android,subscription_renewal,2,1398,699,699
+2026-10-09,TikTok Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-10-09,TikTok Ads,iOS,subscription_initial,2,1998,0,1998
+2026-10-10,Google Ads,Android,one_time_purchase,1,499,0,499
+2026-10-10,Google Ads,Android,subscription_initial,1,699,0,699
+2026-10-10,Google Ads,Android,subscription_renewal,4,2796,0,2796
+2026-10-10,Google Ads,iOS,one_time_purchase,2,1498,0,1498
+2026-10-10,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-10-10,Google Ads,iOS,subscription_renewal,2,1998,0,1998
+2026-10-10,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-10,Meta Ads,iOS,one_time_purchase,2,698,0,698
+2026-10-10,Organic,Android,one_time_purchase,4,2196,0,2196
+2026-10-10,Organic,Android,subscription_initial,4,2796,699,2097
+2026-10-10,Organic,Android,subscription_renewal,3,2097,0,2097
+2026-10-10,Organic,iOS,one_time_purchase,1,1299,0,1299
+2026-10-10,Referral,Android,one_time_purchase,2,2598,1299,1299
+2026-10-10,Referral,Android,subscription_renewal,1,699,0,699
+2026-10-10,Referral,iOS,one_time_purchase,1,199,0,199
+2026-10-10,Referral,iOS,subscription_initial,1,999,0,999
+2026-10-10,Referral,iOS,subscription_renewal,1,999,0,999
+2026-10-10,TikTok Ads,iOS,one_time_purchase,1,499,0,499
+2026-10-10,TikTok Ads,iOS,subscription_renewal,1,999,0,999
+2026-10-11,Google Ads,Android,one_time_purchase,3,2297,0,2297
+2026-10-11,Google Ads,Android,subscription_initial,3,2097,0,2097
+2026-10-11,Google Ads,Android,subscription_renewal,2,1398,699,699
+2026-10-11,Google Ads,iOS,subscription_initial,2,1998,0,1998
+2026-10-11,Google Ads,iOS,subscription_renewal,4,3996,0,3996
+2026-10-11,Meta Ads,Android,one_time_purchase,4,2496,0,2496
+2026-10-11,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-11,Meta Ads,Android,subscription_renewal,2,1398,0,1398
+2026-10-11,Meta Ads,iOS,one_time_purchase,1,199,0,199
+2026-10-11,Meta Ads,iOS,subscription_renewal,2,1998,0,1998
+2026-10-11,Organic,Android,subscription_initial,4,2796,0,2796
+2026-10-11,Organic,Android,subscription_renewal,1,699,0,699
+2026-10-11,Organic,iOS,one_time_purchase,2,698,0,698
+2026-10-11,Organic,iOS,subscription_initial,1,999,0,999
+2026-10-11,Organic,iOS,subscription_renewal,1,999,0,999
+2026-10-11,Referral,Android,one_time_purchase,2,1498,0,1498
+2026-10-11,Referral,Android,subscription_initial,1,699,0,699
+2026-10-11,Referral,iOS,subscription_initial,1,999,0,999
+2026-10-11,TikTok Ads,Android,one_time_purchase,2,698,0,698
+2026-10-11,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-10-11,TikTok Ads,Android,subscription_renewal,2,1398,0,1398
+2026-10-11,TikTok Ads,iOS,one_time_purchase,1,199,0,199
+2026-10-11,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-10-11,TikTok Ads,iOS,subscription_renewal,1,999,0,999
+2026-10-12,Google Ads,Android,subscription_initial,4,2796,699,2097
+2026-10-12,Google Ads,Android,subscription_renewal,1,699,0,699
+2026-10-12,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-10-12,Google Ads,iOS,subscription_renewal,1,999,0,999
+2026-10-12,Meta Ads,Android,one_time_purchase,4,1396,0,1396
+2026-10-12,Meta Ads,Android,subscription_initial,2,1398,699,699
+2026-10-12,Meta Ads,iOS,one_time_purchase,1,499,0,499
+2026-10-12,Meta Ads,iOS,subscription_initial,1,999,999,0
+2026-10-12,Meta Ads,iOS,subscription_renewal,1,999,0,999
+2026-10-12,Organic,Android,one_time_purchase,1,199,0,199
+2026-10-12,Organic,Android,subscription_initial,2,1398,0,1398
+2026-10-12,Organic,Android,subscription_renewal,2,1398,0,1398
+2026-10-12,Organic,iOS,subscription_initial,3,2997,0,2997
+2026-10-12,Referral,Android,subscription_renewal,2,1398,0,1398
+2026-10-12,Referral,iOS,subscription_initial,1,999,0,999
+2026-10-12,TikTok Ads,Android,one_time_purchase,2,1798,0,1798
+2026-10-12,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-10-12,TikTok Ads,Android,subscription_renewal,1,699,0,699
+2026-10-12,TikTok Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-10-12,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-10-13,Google Ads,Android,one_time_purchase,3,1997,0,1997
+2026-10-13,Google Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-13,Google Ads,Android,subscription_renewal,2,1398,0,1398
+2026-10-13,Google Ads,iOS,one_time_purchase,2,698,0,698
+2026-10-13,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-10-13,Meta Ads,Android,one_time_purchase,1,1299,0,1299
+2026-10-13,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-13,Meta Ads,Android,subscription_renewal,1,699,0,699
+2026-10-13,Meta Ads,iOS,one_time_purchase,1,499,0,499
+2026-10-13,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-10-13,Organic,Android,subscription_initial,3,2097,0,2097
+2026-10-13,Organic,iOS,one_time_purchase,1,199,0,199
+2026-10-13,Organic,iOS,subscription_initial,3,2997,0,2997
+2026-10-13,Organic,iOS,subscription_renewal,2,1998,0,1998
+2026-10-13,Referral,Android,one_time_purchase,1,499,0,499
+2026-10-13,Referral,Android,subscription_initial,3,2097,0,2097
+2026-10-13,Referral,Android,subscription_renewal,2,1398,699,699
+2026-10-13,TikTok Ads,Android,subscription_renewal,1,699,0,699
+2026-10-13,TikTok Ads,iOS,one_time_purchase,2,1798,0,1798
+2026-10-14,Google Ads,Android,one_time_purchase,4,1696,0,1696
+2026-10-14,Google Ads,Android,subscription_initial,3,2097,0,2097
+2026-10-14,Google Ads,Android,subscription_renewal,2,1398,0,1398
+2026-10-14,Google Ads,iOS,one_time_purchase,2,1498,0,1498
+2026-10-14,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-10-14,Meta Ads,Android,one_time_purchase,3,2797,0,2797
+2026-10-14,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-14,Meta Ads,iOS,one_time_purchase,2,2598,0,2598
+2026-10-14,Organic,Android,one_time_purchase,1,1299,0,1299
+2026-10-14,Organic,Android,subscription_initial,3,2097,0,2097
+2026-10-14,Organic,Android,subscription_renewal,5,3495,0,3495
+2026-10-14,Organic,iOS,subscription_initial,1,999,0,999
+2026-10-14,Organic,iOS,subscription_renewal,1,999,0,999
+2026-10-14,Referral,Android,one_time_purchase,2,2598,1299,1299
+2026-10-14,Referral,Android,subscription_initial,1,699,0,699
+2026-10-14,Referral,Android,subscription_renewal,1,699,0,699
+2026-10-14,Referral,iOS,subscription_renewal,1,999,0,999
+2026-10-14,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-15,Google Ads,Android,one_time_purchase,1,1299,0,1299
+2026-10-15,Google Ads,Android,subscription_renewal,2,1398,0,1398
+2026-10-15,Google Ads,iOS,one_time_purchase,2,1498,0,1498
+2026-10-15,Google Ads,iOS,subscription_initial,4,3996,0,3996
+2026-10-15,Google Ads,iOS,subscription_renewal,1,999,0,999
+2026-10-15,Meta Ads,Android,one_time_purchase,2,1498,0,1498
+2026-10-15,Meta Ads,Android,subscription_renewal,3,2097,0,2097
+2026-10-15,Meta Ads,iOS,subscription_renewal,1,999,0,999
+2026-10-15,Organic,Android,one_time_purchase,2,1798,0,1798
+2026-10-15,Organic,Android,subscription_initial,4,2796,0,2796
+2026-10-15,Organic,Android,subscription_renewal,4,2796,0,2796
+2026-10-15,Organic,iOS,one_time_purchase,1,199,0,199
+2026-10-15,Organic,iOS,subscription_renewal,1,999,0,999
+2026-10-15,Referral,Android,one_time_purchase,2,1498,0,1498
+2026-10-15,Referral,Android,subscription_initial,1,699,0,699
+2026-10-15,Referral,iOS,one_time_purchase,1,499,0,499
+2026-10-15,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-10-15,TikTok Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-10-16,Google Ads,Android,one_time_purchase,4,4396,0,4396
+2026-10-16,Google Ads,Android,subscription_initial,1,699,0,699
+2026-10-16,Google Ads,Android,subscription_renewal,1,699,0,699
+2026-10-16,Google Ads,iOS,one_time_purchase,2,1498,0,1498
+2026-10-16,Google Ads,iOS,subscription_initial,2,1998,0,1998
+2026-10-16,Google Ads,iOS,subscription_renewal,4,3996,0,3996
+2026-10-16,Meta Ads,Android,one_time_purchase,2,1498,0,1498
+2026-10-16,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-10-16,Meta Ads,Android,subscription_renewal,2,1398,0,1398
+2026-10-16,Meta Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-10-16,Meta Ads,iOS,subscription_initial,2,1998,0,1998
+2026-10-16,Meta Ads,iOS,subscription_renewal,3,2997,0,2997
+2026-10-16,Organic,Android,subscription_initial,1,699,0,699
+2026-10-16,Organic,Android,subscription_renewal,3,2097,0,2097
+2026-10-16,Organic,iOS,subscription_initial,2,1998,999,999
+2026-10-16,Referral,Android,one_time_purchase,3,1197,0,1197
+2026-10-16,Referral,Android,subscription_initial,1,699,0,699
+2026-10-16,Referral,Android,subscription_renewal,1,699,0,699
+2026-10-16,TikTok Ads,Android,one_time_purchase,2,1798,0,1798
+2026-10-16,TikTok Ads,iOS,one_time_purchase,1,199,0,199
+2026-10-16,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-10-17,Google Ads,Android,one_time_purchase,2,1498,1299,199
+2026-10-17,Google Ads,Android,subscription_initial,6,4194,699,3495
+2026-10-17,Google Ads,Android,subscription_renewal,1,699,0,699
+2026-10-17,Google Ads,iOS,one_time_purchase,1,199,0,199
+2026-10-17,Google Ads,iOS,subscription_initial,2,1998,0,1998
+2026-10-17,Google Ads,iOS,subscription_renewal,4,3996,0,3996
+2026-10-17,Meta Ads,Android,one_time_purchase,1,499,0,499
+2026-10-17,Meta Ads,Android,subscription_renewal,1,699,0,699
+2026-10-17,Meta Ads,iOS,one_time_purchase,1,199,0,199
+2026-10-17,Meta Ads,iOS,subscription_initial,2,1998,0,1998
+2026-10-17,Organic,Android,one_time_purchase,4,2196,0,2196
+2026-10-17,Organic,Android,subscription_initial,3,2097,0,2097
+2026-10-17,Organic,Android,subscription_renewal,1,699,0,699
+2026-10-17,Organic,iOS,subscription_initial,1,999,0,999
+2026-10-17,Organic,iOS,subscription_renewal,1,999,0,999
+2026-10-17,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-10-17,TikTok Ads,iOS,subscription_renewal,3,2997,999,1998
+2026-10-18,Google Ads,Android,subscription_initial,1,699,0,699
+2026-10-18,Google Ads,Android,subscription_renewal,1,699,0,699
+2026-10-18,Google Ads,iOS,subscription_initial,3,2997,0,2997
+2026-10-18,Google Ads,iOS,subscription_renewal,1,999,0,999
+2026-10-18,Meta Ads,Android,one_time_purchase,4,2496,0,2496
+2026-10-18,Meta Ads,iOS,one_time_purchase,2,698,0,698
+2026-10-18,Meta Ads,iOS,subscription_initial,2,1998,0,1998
+2026-10-18,Meta Ads,iOS,subscription_renewal,1,999,0,999
+2026-10-18,Organic,Android,one_time_purchase,4,3296,0,3296
+2026-10-18,Organic,Android,subscription_initial,2,1398,0,1398
+2026-10-18,Organic,Android,subscription_renewal,2,1398,0,1398
+2026-10-18,Organic,iOS,one_time_purchase,1,499,0,499
+2026-10-18,Organic,iOS,subscription_initial,2,1998,0,1998
+2026-10-18,Organic,iOS,subscription_renewal,2,1998,0,1998
+2026-10-18,Referral,Android,one_time_purchase,1,199,0,199
+2026-10-18,Referral,Android,subscription_initial,2,1398,0,1398
+2026-10-18,Referral,Android,subscription_renewal,1,699,0,699
+2026-10-18,Referral,iOS,one_time_purchase,1,1299,0,1299
+2026-10-18,Referral,iOS,subscription_initial,3,2997,0,2997
+2026-10-18,TikTok Ads,Android,one_time_purchase,3,2797,0,2797
+2026-10-18,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-18,TikTok Ads,Android,subscription_renewal,1,699,0,699
+2026-10-18,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-10-18,TikTok Ads,iOS,subscription_renewal,1,999,0,999
+2026-10-19,Google Ads,Android,one_time_purchase,1,199,0,199
+2026-10-19,Google Ads,Android,subscription_initial,3,2097,0,2097
+2026-10-19,Google Ads,iOS,one_time_purchase,2,1798,0,1798
+2026-10-19,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-10-19,Google Ads,iOS,subscription_renewal,2,1998,0,1998
+2026-10-19,Meta Ads,Android,one_time_purchase,1,499,0,499
+2026-10-19,Meta Ads,Android,subscription_renewal,1,699,0,699
+2026-10-19,Meta Ads,iOS,one_time_purchase,4,4396,0,4396
+2026-10-19,Meta Ads,iOS,subscription_initial,3,2997,0,2997
+2026-10-19,Meta Ads,iOS,subscription_renewal,2,1998,0,1998
+2026-10-19,Organic,Android,one_time_purchase,6,3694,0,3694
+2026-10-19,Organic,Android,subscription_initial,1,699,0,699
+2026-10-19,Organic,Android,subscription_renewal,1,699,699,0
+2026-10-19,Organic,iOS,one_time_purchase,1,1299,0,1299
+2026-10-19,Organic,iOS,subscription_initial,1,999,0,999
+2026-10-19,Referral,Android,one_time_purchase,1,1299,0,1299
+2026-10-19,Referral,Android,subscription_initial,2,1398,0,1398
+2026-10-19,TikTok Ads,Android,one_time_purchase,3,2297,0,2297
+2026-10-19,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-10-19,TikTok Ads,iOS,one_time_purchase,1,199,0,199
+2026-10-19,TikTok Ads,iOS,subscription_renewal,1,999,0,999
+2026-10-20,Google Ads,Android,one_time_purchase,3,1197,698,499
+2026-10-20,Google Ads,Android,subscription_initial,4,2796,0,2796
+2026-10-20,Google Ads,Android,subscription_renewal,1,699,0,699
+2026-10-20,Google Ads,iOS,one_time_purchase,2,1798,0,1798
+2026-10-20,Google Ads,iOS,subscription_initial,2,1998,0,1998
+2026-10-20,Google Ads,iOS,subscription_renewal,3,2997,0,2997
+2026-10-20,Meta Ads,Android,one_time_purchase,3,1697,0,1697
+2026-10-20,Meta Ads,Android,subscription_initial,5,3495,699,2796
+2026-10-20,Meta Ads,iOS,subscription_initial,3,2997,0,2997
+2026-10-20,Meta Ads,iOS,subscription_renewal,1,999,999,0
+2026-10-20,Organic,Android,one_time_purchase,1,1299,0,1299
+2026-10-20,Organic,Android,subscription_initial,2,1398,0,1398
+2026-10-20,Organic,Android,subscription_renewal,2,1398,0,1398
+2026-10-20,Organic,iOS,one_time_purchase,2,1498,0,1498
+2026-10-20,Referral,Android,one_time_purchase,1,199,0,199
+2026-10-20,Referral,Android,subscription_renewal,3,2097,0,2097
+2026-10-20,Referral,iOS,one_time_purchase,2,698,0,698
+2026-10-20,Referral,iOS,subscription_initial,2,1998,0,1998
+2026-10-20,Referral,iOS,subscription_renewal,1,999,0,999
+2026-10-20,TikTok Ads,Android,one_time_purchase,1,199,199,0
+2026-10-20,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-10-20,TikTok Ads,Android,subscription_renewal,1,699,0,699
+2026-10-21,Google Ads,Android,one_time_purchase,4,2496,499,1997
+2026-10-21,Google Ads,Android,subscription_initial,3,2097,0,2097
+2026-10-21,Google Ads,Android,subscription_renewal,3,2097,0,2097
+2026-10-21,Google Ads,iOS,one_time_purchase,3,3897,0,3897
+2026-10-21,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-10-21,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-10-21,Meta Ads,Android,subscription_renewal,3,2097,699,1398
+2026-10-21,Meta Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-10-21,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-10-21,Organic,Android,one_time_purchase,2,998,499,499
+2026-10-21,Organic,Android,subscription_renewal,1,699,0,699
+2026-10-21,Organic,iOS,subscription_renewal,1,999,0,999
+2026-10-21,Referral,Android,one_time_purchase,5,3795,0,3795
+2026-10-21,Referral,Android,subscription_renewal,2,1398,0,1398
+2026-10-21,Referral,iOS,one_time_purchase,1,499,0,499
+2026-10-21,Referral,iOS,subscription_initial,1,999,0,999
+2026-10-21,TikTok Ads,Android,one_time_purchase,1,1299,0,1299
+2026-10-21,TikTok Ads,Android,subscription_renewal,2,1398,0,1398
+2026-10-21,TikTok Ads,iOS,one_time_purchase,2,998,0,998
+2026-10-21,TikTok Ads,iOS,subscription_renewal,2,1998,0,1998
+2026-10-22,Google Ads,Android,subscription_initial,5,3495,0,3495
+2026-10-22,Google Ads,Android,subscription_renewal,3,2097,0,2097
+2026-10-22,Google Ads,iOS,one_time_purchase,1,199,0,199
+2026-10-22,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-10-22,Google Ads,iOS,subscription_renewal,1,999,0,999
+2026-10-22,Meta Ads,Android,one_time_purchase,2,998,0,998
+2026-10-22,Meta Ads,Android,subscription_initial,3,2097,0,2097
+2026-10-22,Meta Ads,Android,subscription_renewal,1,699,0,699
+2026-10-22,Meta Ads,iOS,one_time_purchase,1,499,0,499
+2026-10-22,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-10-22,Meta Ads,iOS,subscription_renewal,3,2997,0,2997
+2026-10-22,Organic,Android,one_time_purchase,3,2297,0,2297
+2026-10-22,Organic,Android,subscription_initial,4,2796,0,2796
+2026-10-22,Organic,Android,subscription_renewal,1,699,0,699
+2026-10-22,Organic,iOS,one_time_purchase,2,1498,0,1498
+2026-10-22,Organic,iOS,subscription_initial,3,2997,0,2997
+2026-10-22,Organic,iOS,subscription_renewal,1,999,0,999
+2026-10-22,Referral,Android,one_time_purchase,1,499,499,0
+2026-10-22,Referral,Android,subscription_initial,1,699,0,699
+2026-10-22,Referral,Android,subscription_renewal,1,699,0,699
+2026-10-22,Referral,iOS,subscription_initial,1,999,0,999
+2026-10-22,Referral,iOS,subscription_renewal,1,999,0,999
+2026-10-22,TikTok Ads,Android,one_time_purchase,2,698,0,698
+2026-10-22,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-22,TikTok Ads,iOS,one_time_purchase,2,1498,1299,199
+2026-10-22,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-10-23,Google Ads,Android,one_time_purchase,3,3897,0,3897
+2026-10-23,Google Ads,Android,subscription_initial,1,699,0,699
+2026-10-23,Google Ads,Android,subscription_renewal,4,2796,0,2796
+2026-10-23,Google Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-10-23,Google Ads,iOS,subscription_initial,3,2997,0,2997
+2026-10-23,Meta Ads,Android,one_time_purchase,3,1997,0,1997
+2026-10-23,Meta Ads,Android,subscription_initial,3,2097,699,1398
+2026-10-23,Meta Ads,Android,subscription_renewal,1,699,0,699
+2026-10-23,Meta Ads,iOS,one_time_purchase,2,698,0,698
+2026-10-23,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-10-23,Organic,Android,one_time_purchase,3,2297,0,2297
+2026-10-23,Organic,Android,subscription_initial,1,699,0,699
+2026-10-23,Organic,Android,subscription_renewal,2,1398,0,1398
+2026-10-23,Organic,iOS,one_time_purchase,1,199,0,199
+2026-10-23,Organic,iOS,subscription_initial,2,1998,0,1998
+2026-10-23,Organic,iOS,subscription_renewal,1,999,0,999
+2026-10-23,Referral,Android,one_time_purchase,1,499,0,499
+2026-10-23,Referral,Android,subscription_initial,2,1398,0,1398
+2026-10-23,TikTok Ads,Android,one_time_purchase,2,1798,0,1798
+2026-10-23,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-10-23,TikTok Ads,Android,subscription_renewal,1,699,0,699
+2026-10-24,Google Ads,Android,one_time_purchase,2,998,0,998
+2026-10-24,Google Ads,Android,subscription_initial,4,2796,0,2796
+2026-10-24,Google Ads,Android,subscription_renewal,1,699,0,699
+2026-10-24,Google Ads,iOS,one_time_purchase,2,698,0,698
+2026-10-24,Google Ads,iOS,subscription_initial,2,1998,0,1998
+2026-10-24,Google Ads,iOS,subscription_renewal,2,1998,0,1998
+2026-10-24,Meta Ads,Android,one_time_purchase,2,398,0,398
+2026-10-24,Meta Ads,iOS,subscription_initial,2,1998,999,999
+2026-10-24,Meta Ads,iOS,subscription_renewal,1,999,0,999
+2026-10-24,Organic,Android,one_time_purchase,3,2297,0,2297
+2026-10-24,Organic,Android,subscription_initial,2,1398,0,1398
+2026-10-24,Organic,Android,subscription_renewal,3,2097,0,2097
+2026-10-24,Organic,iOS,one_time_purchase,2,698,0,698
+2026-10-24,Organic,iOS,subscription_initial,2,1998,0,1998
+2026-10-24,Referral,Android,one_time_purchase,2,1798,0,1798
+2026-10-24,Referral,Android,subscription_initial,1,699,0,699
+2026-10-24,Referral,iOS,subscription_initial,1,999,0,999
+2026-10-24,Referral,iOS,subscription_renewal,1,999,0,999
+2026-10-24,TikTok Ads,Android,one_time_purchase,1,499,0,499
+2026-10-24,TikTok Ads,iOS,one_time_purchase,2,1498,0,1498
+2026-10-24,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-10-25,Google Ads,Android,one_time_purchase,1,199,0,199
+2026-10-25,Google Ads,Android,subscription_initial,1,699,0,699
+2026-10-25,Google Ads,Android,subscription_renewal,3,2097,0,2097
+2026-10-25,Google Ads,iOS,one_time_purchase,2,2598,0,2598
+2026-10-25,Google Ads,iOS,subscription_renewal,1,999,0,999
+2026-10-25,Meta Ads,Android,one_time_purchase,3,2297,0,2297
+2026-10-25,Meta Ads,Android,subscription_renewal,1,699,0,699
+2026-10-25,Meta Ads,iOS,subscription_initial,2,1998,0,1998
+2026-10-25,Organic,Android,one_time_purchase,3,3897,0,3897
+2026-10-25,Organic,Android,subscription_initial,2,1398,0,1398
+2026-10-25,Organic,Android,subscription_renewal,1,699,0,699
+2026-10-25,Organic,iOS,subscription_initial,2,1998,0,1998
+2026-10-25,Referral,Android,subscription_initial,2,1398,0,1398
+2026-10-25,TikTok Ads,Android,one_time_purchase,1,199,0,199
+2026-10-25,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-25,TikTok Ads,iOS,one_time_purchase,1,199,0,199
+2026-10-25,TikTok Ads,iOS,subscription_renewal,2,1998,0,1998
+2026-10-26,Google Ads,Android,subscription_initial,3,2097,0,2097
+2026-10-26,Google Ads,Android,subscription_renewal,3,2097,0,2097
+2026-10-26,Google Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-10-26,Meta Ads,Android,one_time_purchase,3,1997,0,1997
+2026-10-26,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-26,Meta Ads,Android,subscription_renewal,1,699,0,699
+2026-10-26,Meta Ads,iOS,one_time_purchase,1,499,0,499
+2026-10-26,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-10-26,Organic,Android,subscription_initial,3,2097,0,2097
+2026-10-26,Organic,Android,subscription_renewal,2,1398,0,1398
+2026-10-26,Organic,iOS,one_time_purchase,2,398,0,398
+2026-10-26,Organic,iOS,subscription_initial,1,999,0,999
+2026-10-26,Organic,iOS,subscription_renewal,1,999,0,999
+2026-10-26,Referral,Android,subscription_initial,1,699,0,699
+2026-10-26,Referral,iOS,one_time_purchase,1,1299,0,1299
+2026-10-26,Referral,iOS,subscription_renewal,2,1998,0,1998
+2026-10-26,TikTok Ads,Android,one_time_purchase,4,2496,0,2496
+2026-10-26,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-26,TikTok Ads,Android,subscription_renewal,2,1398,0,1398
+2026-10-26,TikTok Ads,iOS,one_time_purchase,2,1798,0,1798
+2026-10-27,Google Ads,Android,one_time_purchase,2,1798,0,1798
+2026-10-27,Google Ads,Android,subscription_initial,3,2097,0,2097
+2026-10-27,Google Ads,Android,subscription_renewal,4,2796,699,2097
+2026-10-27,Google Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-10-27,Google Ads,iOS,subscription_initial,2,1998,0,1998
+2026-10-27,Meta Ads,Android,one_time_purchase,3,1697,0,1697
+2026-10-27,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-27,Meta Ads,Android,subscription_renewal,1,699,0,699
+2026-10-27,Meta Ads,iOS,one_time_purchase,2,398,0,398
+2026-10-27,Meta Ads,iOS,subscription_renewal,1,999,0,999
+2026-10-27,Organic,Android,one_time_purchase,3,597,0,597
+2026-10-27,Organic,Android,subscription_renewal,1,699,0,699
+2026-10-27,Referral,Android,subscription_renewal,1,699,0,699
+2026-10-27,Referral,iOS,subscription_initial,1,999,0,999
+2026-10-27,Referral,iOS,subscription_renewal,1,999,0,999
+2026-10-27,TikTok Ads,Android,one_time_purchase,4,3296,1299,1997
+2026-10-27,TikTok Ads,Android,subscription_renewal,1,699,0,699
+2026-10-27,TikTok Ads,iOS,subscription_initial,3,2997,0,2997
+2026-10-28,Google Ads,Android,one_time_purchase,2,698,0,698
+2026-10-28,Google Ads,Android,subscription_renewal,2,1398,0,1398
+2026-10-28,Google Ads,iOS,one_time_purchase,1,199,0,199
+2026-10-28,Meta Ads,Android,one_time_purchase,4,2196,199,1997
+2026-10-28,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-28,Meta Ads,Android,subscription_renewal,1,699,0,699
+2026-10-28,Meta Ads,iOS,one_time_purchase,2,1498,0,1498
+2026-10-28,Meta Ads,iOS,subscription_initial,2,1998,0,1998
+2026-10-28,Meta Ads,iOS,subscription_renewal,1,999,0,999
+2026-10-28,Organic,Android,one_time_purchase,1,1299,0,1299
+2026-10-28,Organic,Android,subscription_initial,3,2097,0,2097
+2026-10-28,Organic,Android,subscription_renewal,2,1398,0,1398
+2026-10-28,Organic,iOS,one_time_purchase,1,199,0,199
+2026-10-28,Organic,iOS,subscription_initial,2,1998,0,1998
+2026-10-28,Organic,iOS,subscription_renewal,1,999,0,999
+2026-10-28,Referral,Android,subscription_initial,1,699,0,699
+2026-10-28,Referral,Android,subscription_renewal,1,699,0,699
+2026-10-28,Referral,iOS,one_time_purchase,1,199,0,199
+2026-10-28,TikTok Ads,Android,one_time_purchase,3,2297,499,1798
+2026-10-28,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-10-28,TikTok Ads,Android,subscription_renewal,1,699,0,699
+2026-10-28,TikTok Ads,iOS,one_time_purchase,2,398,398,0
+2026-10-29,Google Ads,Android,one_time_purchase,4,2496,199,2297
+2026-10-29,Google Ads,Android,subscription_renewal,2,1398,0,1398
+2026-10-29,Google Ads,iOS,subscription_initial,3,2997,0,2997
+2026-10-29,Meta Ads,Android,one_time_purchase,5,4895,0,4895
+2026-10-29,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-29,Meta Ads,Android,subscription_renewal,1,699,0,699
+2026-10-29,Meta Ads,iOS,one_time_purchase,1,199,0,199
+2026-10-29,Meta Ads,iOS,subscription_initial,2,1998,0,1998
+2026-10-29,Meta Ads,iOS,subscription_renewal,1,999,0,999
+2026-10-29,Organic,Android,one_time_purchase,2,698,0,698
+2026-10-29,Organic,Android,subscription_initial,3,2097,0,2097
+2026-10-29,Organic,Android,subscription_renewal,1,699,0,699
+2026-10-29,Organic,iOS,one_time_purchase,2,698,0,698
+2026-10-29,Referral,Android,one_time_purchase,2,1498,0,1498
+2026-10-29,Referral,Android,subscription_renewal,1,699,0,699
+2026-10-29,Referral,iOS,one_time_purchase,1,499,0,499
+2026-10-29,Referral,iOS,subscription_initial,2,1998,0,1998
+2026-10-29,TikTok Ads,Android,one_time_purchase,2,698,0,698
+2026-10-29,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-10-29,TikTok Ads,iOS,one_time_purchase,3,1197,0,1197
+2026-10-29,TikTok Ads,iOS,subscription_initial,2,1998,0,1998
+2026-10-29,TikTok Ads,iOS,subscription_renewal,1,999,0,999
+2026-10-30,Google Ads,Android,one_time_purchase,1,199,0,199
+2026-10-30,Google Ads,Android,subscription_initial,3,2097,0,2097
+2026-10-30,Google Ads,Android,subscription_renewal,1,699,0,699
+2026-10-30,Google Ads,iOS,one_time_purchase,1,199,0,199
+2026-10-30,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-10-30,Google Ads,iOS,subscription_renewal,2,1998,0,1998
+2026-10-30,Meta Ads,Android,one_time_purchase,4,4396,0,4396
+2026-10-30,Meta Ads,Android,subscription_initial,3,2097,0,2097
+2026-10-30,Meta Ads,Android,subscription_renewal,1,699,0,699
+2026-10-30,Meta Ads,iOS,one_time_purchase,4,4096,199,3897
+2026-10-30,Organic,Android,one_time_purchase,4,3596,499,3097
+2026-10-30,Organic,Android,subscription_initial,2,1398,0,1398
+2026-10-30,Organic,Android,subscription_renewal,1,699,0,699
+2026-10-30,Organic,iOS,one_time_purchase,3,2797,0,2797
+2026-10-30,Organic,iOS,subscription_initial,1,999,999,0
+2026-10-30,Organic,iOS,subscription_renewal,2,1998,0,1998
+2026-10-30,Referral,Android,one_time_purchase,3,1197,0,1197
+2026-10-30,Referral,iOS,subscription_initial,1,999,0,999
+2026-10-30,Referral,iOS,subscription_renewal,2,1998,0,1998
+2026-10-30,TikTok Ads,Android,one_time_purchase,2,1498,0,1498
+2026-10-30,TikTok Ads,iOS,one_time_purchase,1,199,0,199
+2026-10-31,Google Ads,Android,one_time_purchase,5,4295,0,4295
+2026-10-31,Google Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-31,Google Ads,Android,subscription_renewal,3,2097,0,2097
+2026-10-31,Google Ads,iOS,one_time_purchase,2,1798,0,1798
+2026-10-31,Google Ads,iOS,subscription_initial,2,1998,0,1998
+2026-10-31,Meta Ads,Android,one_time_purchase,1,499,0,499
+2026-10-31,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-10-31,Meta Ads,Android,subscription_renewal,3,2097,0,2097
+2026-10-31,Meta Ads,iOS,one_time_purchase,1,499,0,499
+2026-10-31,Meta Ads,iOS,subscription_renewal,2,1998,0,1998
+2026-10-31,Organic,Android,one_time_purchase,1,499,0,499
+2026-10-31,Organic,Android,subscription_initial,3,2097,0,2097
+2026-10-31,Organic,Android,subscription_renewal,1,699,0,699
+2026-10-31,Organic,iOS,one_time_purchase,2,1498,0,1498
+2026-10-31,Organic,iOS,subscription_initial,2,1998,0,1998
+2026-10-31,Referral,Android,one_time_purchase,1,1299,0,1299
+2026-10-31,Referral,Android,subscription_initial,3,2097,0,2097
+2026-10-31,Referral,Android,subscription_renewal,2,1398,0,1398
+2026-10-31,Referral,iOS,one_time_purchase,2,1798,0,1798
+2026-10-31,Referral,iOS,subscription_renewal,1,999,0,999
+2026-10-31,TikTok Ads,Android,one_time_purchase,3,2797,0,2797
+2026-10-31,TikTok Ads,Android,subscription_initial,3,2097,0,2097
+2026-10-31,TikTok Ads,iOS,one_time_purchase,2,398,0,398
+2026-10-31,TikTok Ads,iOS,subscription_initial,2,1998,0,1998
+2026-10-31,TikTok Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-01,Google Ads,Android,one_time_purchase,2,1798,0,1798
+2026-11-01,Google Ads,Android,subscription_initial,2,1398,0,1398
+2026-11-01,Google Ads,Android,subscription_renewal,1,699,0,699
+2026-11-01,Google Ads,iOS,subscription_initial,2,1998,0,1998
+2026-11-01,Google Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-01,Meta Ads,Android,one_time_purchase,4,4396,0,4396
+2026-11-01,Meta Ads,Android,subscription_initial,3,2097,699,1398
+2026-11-01,Meta Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-01,Meta Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-11-01,Organic,Android,one_time_purchase,3,897,0,897
+2026-11-01,Organic,Android,subscription_initial,2,1398,0,1398
+2026-11-01,Organic,Android,subscription_renewal,3,2097,0,2097
+2026-11-01,Organic,iOS,one_time_purchase,3,1697,0,1697
+2026-11-01,Organic,iOS,subscription_renewal,2,1998,0,1998
+2026-11-01,Referral,Android,one_time_purchase,1,1299,0,1299
+2026-11-01,Referral,Android,subscription_initial,1,699,0,699
+2026-11-01,Referral,Android,subscription_renewal,3,2097,0,2097
+2026-11-01,Referral,iOS,subscription_initial,1,999,0,999
+2026-11-01,TikTok Ads,Android,one_time_purchase,2,998,0,998
+2026-11-01,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-11-01,TikTok Ads,Android,subscription_renewal,1,699,0,699
+2026-11-02,Google Ads,Android,one_time_purchase,5,5395,0,5395
+2026-11-02,Google Ads,Android,subscription_initial,2,1398,0,1398
+2026-11-02,Google Ads,Android,subscription_renewal,1,699,0,699
+2026-11-02,Google Ads,iOS,one_time_purchase,1,199,0,199
+2026-11-02,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-11-02,Meta Ads,Android,one_time_purchase,3,1697,0,1697
+2026-11-02,Meta Ads,Android,subscription_initial,1,699,699,0
+2026-11-02,Meta Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-02,Meta Ads,iOS,subscription_renewal,2,1998,0,1998
+2026-11-02,Organic,Android,one_time_purchase,2,998,0,998
+2026-11-02,Organic,Android,subscription_initial,4,2796,0,2796
+2026-11-02,Organic,Android,subscription_renewal,2,1398,0,1398
+2026-11-02,Organic,iOS,one_time_purchase,1,499,0,499
+2026-11-02,Referral,Android,one_time_purchase,1,1299,0,1299
+2026-11-02,TikTok Ads,Android,one_time_purchase,2,698,0,698
+2026-11-02,TikTok Ads,Android,subscription_renewal,1,699,0,699
+2026-11-02,TikTok Ads,iOS,one_time_purchase,1,499,0,499
+2026-11-02,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-11-02,TikTok Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-03,Google Ads,Android,one_time_purchase,1,1299,0,1299
+2026-11-03,Google Ads,Android,subscription_initial,3,2097,699,1398
+2026-11-03,Google Ads,Android,subscription_renewal,1,699,0,699
+2026-11-03,Google Ads,iOS,one_time_purchase,2,1798,0,1798
+2026-11-03,Google Ads,iOS,subscription_initial,3,2997,0,2997
+2026-11-03,Google Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-03,Meta Ads,Android,one_time_purchase,2,398,0,398
+2026-11-03,Meta Ads,Android,subscription_initial,3,2097,699,1398
+2026-11-03,Meta Ads,Android,subscription_renewal,1,699,0,699
+2026-11-03,Meta Ads,iOS,one_time_purchase,1,199,0,199
+2026-11-03,Meta Ads,iOS,subscription_renewal,1,999,999,0
+2026-11-03,Organic,Android,one_time_purchase,1,199,0,199
+2026-11-03,Organic,Android,subscription_initial,5,3495,0,3495
+2026-11-03,Organic,Android,subscription_renewal,3,2097,0,2097
+2026-11-03,Organic,iOS,one_time_purchase,1,199,0,199
+2026-11-03,Organic,iOS,subscription_initial,1,999,0,999
+2026-11-03,Organic,iOS,subscription_renewal,1,999,0,999
+2026-11-03,TikTok Ads,Android,one_time_purchase,2,1798,0,1798
+2026-11-03,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-11-04,Google Ads,Android,one_time_purchase,1,1299,0,1299
+2026-11-04,Google Ads,Android,subscription_initial,6,4194,0,4194
+2026-11-04,Google Ads,Android,subscription_renewal,2,1398,699,699
+2026-11-04,Google Ads,iOS,one_time_purchase,3,1997,0,1997
+2026-11-04,Google Ads,iOS,subscription_initial,3,2997,0,2997
+2026-11-04,Meta Ads,Android,one_time_purchase,2,998,499,499
+2026-11-04,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-11-04,Meta Ads,iOS,subscription_initial,3,2997,999,1998
+2026-11-04,Organic,Android,one_time_purchase,3,2797,0,2797
+2026-11-04,Organic,Android,subscription_initial,2,1398,0,1398
+2026-11-04,Organic,Android,subscription_renewal,3,2097,699,1398
+2026-11-04,Organic,iOS,one_time_purchase,2,2598,0,2598
+2026-11-04,Organic,iOS,subscription_initial,5,4995,0,4995
+2026-11-04,Organic,iOS,subscription_renewal,1,999,0,999
+2026-11-04,Referral,Android,one_time_purchase,1,1299,0,1299
+2026-11-04,Referral,iOS,subscription_initial,1,999,0,999
+2026-11-04,TikTok Ads,Android,one_time_purchase,2,1498,0,1498
+2026-11-04,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-11-04,TikTok Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-04,TikTok Ads,iOS,one_time_purchase,3,1997,1299,698
+2026-11-05,Google Ads,Android,one_time_purchase,3,3097,0,3097
+2026-11-05,Google Ads,Android,subscription_initial,1,699,0,699
+2026-11-05,Google Ads,iOS,one_time_purchase,1,499,0,499
+2026-11-05,Google Ads,iOS,subscription_initial,2,1998,0,1998
+2026-11-05,Google Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-05,Meta Ads,Android,one_time_purchase,2,998,0,998
+2026-11-05,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-11-05,Meta Ads,Android,subscription_renewal,1,699,0,699
+2026-11-05,Meta Ads,iOS,one_time_purchase,2,1498,0,1498
+2026-11-05,Organic,Android,one_time_purchase,3,1497,0,1497
+2026-11-05,Organic,Android,subscription_initial,2,1398,0,1398
+2026-11-05,Organic,Android,subscription_renewal,3,2097,0,2097
+2026-11-05,Organic,iOS,one_time_purchase,1,199,0,199
+2026-11-05,Organic,iOS,subscription_initial,1,999,0,999
+2026-11-05,Organic,iOS,subscription_renewal,2,1998,0,1998
+2026-11-05,Referral,Android,one_time_purchase,2,998,0,998
+2026-11-05,Referral,Android,subscription_renewal,1,699,0,699
+2026-11-05,Referral,iOS,subscription_renewal,1,999,0,999
+2026-11-05,TikTok Ads,Android,one_time_purchase,2,998,0,998
+2026-11-05,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-11-05,TikTok Ads,Android,subscription_renewal,1,699,0,699
+2026-11-05,TikTok Ads,iOS,one_time_purchase,1,499,0,499
+2026-11-05,TikTok Ads,iOS,subscription_initial,3,2997,0,2997
+2026-11-06,Google Ads,Android,one_time_purchase,3,1197,0,1197
+2026-11-06,Google Ads,Android,subscription_initial,7,4893,0,4893
+2026-11-06,Google Ads,Android,subscription_renewal,3,2097,0,2097
+2026-11-06,Google Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-11-06,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-11-06,Google Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-06,Meta Ads,Android,one_time_purchase,2,998,0,998
+2026-11-06,Meta Ads,Android,subscription_initial,2,1398,699,699
+2026-11-06,Meta Ads,Android,subscription_renewal,1,699,0,699
+2026-11-06,Organic,Android,one_time_purchase,2,1798,0,1798
+2026-11-06,Organic,Android,subscription_initial,2,1398,0,1398
+2026-11-06,Organic,Android,subscription_renewal,3,2097,0,2097
+2026-11-06,Organic,iOS,one_time_purchase,1,499,0,499
+2026-11-06,Organic,iOS,subscription_initial,1,999,0,999
+2026-11-06,Organic,iOS,subscription_renewal,1,999,0,999
+2026-11-06,Referral,Android,one_time_purchase,1,199,0,199
+2026-11-06,Referral,Android,subscription_initial,2,1398,0,1398
+2026-11-06,Referral,Android,subscription_renewal,1,699,0,699
+2026-11-06,Referral,iOS,one_time_purchase,1,199,0,199
+2026-11-06,Referral,iOS,subscription_initial,3,2997,0,2997
+2026-11-06,Referral,iOS,subscription_renewal,1,999,0,999
+2026-11-06,TikTok Ads,Android,one_time_purchase,2,398,0,398
+2026-11-06,TikTok Ads,Android,subscription_renewal,1,699,0,699
+2026-11-06,TikTok Ads,iOS,one_time_purchase,3,1997,0,1997
+2026-11-06,TikTok Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-07,Google Ads,Android,one_time_purchase,4,1096,199,897
+2026-11-07,Google Ads,Android,subscription_initial,1,699,0,699
+2026-11-07,Google Ads,Android,subscription_renewal,4,2796,0,2796
+2026-11-07,Google Ads,iOS,one_time_purchase,1,199,0,199
+2026-11-07,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-11-07,Google Ads,iOS,subscription_renewal,2,1998,0,1998
+2026-11-07,Meta Ads,Android,one_time_purchase,1,1299,0,1299
+2026-11-07,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-11-07,Meta Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-07,Meta Ads,iOS,one_time_purchase,1,199,0,199
+2026-11-07,Organic,Android,one_time_purchase,1,1299,0,1299
+2026-11-07,Organic,Android,subscription_renewal,4,2796,0,2796
+2026-11-07,Organic,iOS,one_time_purchase,2,1798,0,1798
+2026-11-07,Organic,iOS,subscription_initial,2,1998,0,1998
+2026-11-07,Referral,Android,one_time_purchase,1,499,0,499
+2026-11-07,Referral,iOS,subscription_initial,1,999,0,999
+2026-11-07,Referral,iOS,subscription_renewal,1,999,0,999
+2026-11-07,TikTok Ads,Android,one_time_purchase,3,1997,0,1997
+2026-11-07,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-11-07,TikTok Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-07,TikTok Ads,iOS,one_time_purchase,2,1498,0,1498
+2026-11-07,TikTok Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-08,Google Ads,Android,one_time_purchase,5,4595,0,4595
+2026-11-08,Google Ads,Android,subscription_initial,5,3495,699,2796
+2026-11-08,Google Ads,Android,subscription_renewal,3,2097,0,2097
+2026-11-08,Google Ads,iOS,one_time_purchase,5,2695,0,2695
+2026-11-08,Google Ads,iOS,subscription_initial,3,2997,0,2997
+2026-11-08,Google Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-08,Meta Ads,Android,one_time_purchase,5,3195,0,3195
+2026-11-08,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-11-08,Meta Ads,Android,subscription_renewal,4,2796,0,2796
+2026-11-08,Meta Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-11-08,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-11-08,Organic,Android,one_time_purchase,2,1498,199,1299
+2026-11-08,Organic,Android,subscription_initial,2,1398,699,699
+2026-11-08,Organic,Android,subscription_renewal,2,1398,0,1398
+2026-11-08,Organic,iOS,one_time_purchase,3,2297,0,2297
+2026-11-08,Organic,iOS,subscription_initial,2,1998,0,1998
+2026-11-08,Organic,iOS,subscription_renewal,1,999,0,999
+2026-11-08,Referral,iOS,subscription_initial,1,999,0,999
+2026-11-08,TikTok Ads,Android,one_time_purchase,3,3097,1299,1798
+2026-11-08,TikTok Ads,Android,subscription_renewal,3,2097,0,2097
+2026-11-08,TikTok Ads,iOS,one_time_purchase,1,199,199,0
+2026-11-08,TikTok Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-09,Google Ads,Android,one_time_purchase,5,2695,499,2196
+2026-11-09,Google Ads,Android,subscription_initial,1,699,0,699
+2026-11-09,Google Ads,Android,subscription_renewal,5,3495,0,3495
+2026-11-09,Google Ads,iOS,one_time_purchase,2,1798,0,1798
+2026-11-09,Google Ads,iOS,subscription_initial,3,2997,0,2997
+2026-11-09,Google Ads,iOS,subscription_renewal,2,1998,999,999
+2026-11-09,Meta Ads,Android,one_time_purchase,1,199,0,199
+2026-11-09,Meta Ads,Android,subscription_initial,3,2097,0,2097
+2026-11-09,Meta Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-09,Meta Ads,iOS,one_time_purchase,3,2297,499,1798
+2026-11-09,Organic,Android,one_time_purchase,4,1696,0,1696
+2026-11-09,Organic,Android,subscription_initial,1,699,0,699
+2026-11-09,Organic,Android,subscription_renewal,7,4893,0,4893
+2026-11-09,Organic,iOS,one_time_purchase,1,199,0,199
+2026-11-09,Referral,Android,one_time_purchase,2,1798,0,1798
+2026-11-09,Referral,Android,subscription_renewal,1,699,0,699
+2026-11-09,Referral,iOS,one_time_purchase,1,499,0,499
+2026-11-09,Referral,iOS,subscription_initial,1,999,0,999
+2026-11-09,Referral,iOS,subscription_renewal,2,1998,0,1998
+2026-11-09,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-11-09,TikTok Ads,iOS,one_time_purchase,1,499,0,499
+2026-11-09,TikTok Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-10,Google Ads,Android,one_time_purchase,4,3296,0,3296
+2026-11-10,Google Ads,Android,subscription_initial,3,2097,0,2097
+2026-11-10,Google Ads,Android,subscription_renewal,3,2097,0,2097
+2026-11-10,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-11-10,Google Ads,iOS,subscription_renewal,3,2997,0,2997
+2026-11-10,Meta Ads,Android,one_time_purchase,3,1197,0,1197
+2026-11-10,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-11-10,Meta Ads,Android,subscription_renewal,3,2097,0,2097
+2026-11-10,Meta Ads,iOS,one_time_purchase,1,499,0,499
+2026-11-10,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-11-10,Meta Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-10,Organic,Android,one_time_purchase,2,1498,0,1498
+2026-11-10,Organic,Android,subscription_renewal,4,2796,699,2097
+2026-11-10,Organic,iOS,one_time_purchase,2,398,0,398
+2026-11-10,Organic,iOS,subscription_initial,2,1998,0,1998
+2026-11-10,Organic,iOS,subscription_renewal,1,999,0,999
+2026-11-10,Referral,Android,subscription_initial,1,699,0,699
+2026-11-10,Referral,Android,subscription_renewal,1,699,0,699
+2026-11-10,Referral,iOS,subscription_renewal,1,999,0,999
+2026-11-10,TikTok Ads,Android,one_time_purchase,2,698,0,698
+2026-11-10,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-11-10,TikTok Ads,Android,subscription_renewal,1,699,0,699
+2026-11-10,TikTok Ads,iOS,one_time_purchase,2,1798,0,1798
+2026-11-10,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-11-11,Google Ads,Android,one_time_purchase,1,199,0,199
+2026-11-11,Google Ads,Android,subscription_initial,1,699,0,699
+2026-11-11,Google Ads,Android,subscription_renewal,3,2097,0,2097
+2026-11-11,Google Ads,iOS,one_time_purchase,3,1997,0,1997
+2026-11-11,Google Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-11,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-11-11,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-11-11,Meta Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-11,Organic,Android,one_time_purchase,2,1498,0,1498
+2026-11-11,Organic,Android,subscription_initial,3,2097,699,1398
+2026-11-11,Organic,Android,subscription_renewal,4,2796,0,2796
+2026-11-11,Organic,iOS,subscription_initial,1,999,0,999
+2026-11-11,Organic,iOS,subscription_renewal,3,2997,0,2997
+2026-11-11,Referral,Android,one_time_purchase,1,1299,0,1299
+2026-11-11,Referral,Android,subscription_initial,2,1398,0,1398
+2026-11-11,Referral,Android,subscription_renewal,2,1398,0,1398
+2026-11-11,Referral,iOS,one_time_purchase,1,1299,0,1299
+2026-11-11,Referral,iOS,subscription_initial,1,999,0,999
+2026-11-11,Referral,iOS,subscription_renewal,1,999,0,999
+2026-11-11,TikTok Ads,Android,one_time_purchase,1,499,0,499
+2026-11-11,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-11-11,TikTok Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-11,TikTok Ads,iOS,one_time_purchase,1,199,0,199
+2026-11-11,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-11-11,TikTok Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-12,Google Ads,Android,one_time_purchase,2,698,0,698
+2026-11-12,Google Ads,Android,subscription_initial,4,2796,699,2097
+2026-11-12,Google Ads,Android,subscription_renewal,3,2097,0,2097
+2026-11-12,Google Ads,iOS,one_time_purchase,1,199,0,199
+2026-11-12,Google Ads,iOS,subscription_initial,3,2997,0,2997
+2026-11-12,Google Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-12,Meta Ads,Android,one_time_purchase,4,2796,0,2796
+2026-11-12,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-11-12,Meta Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-12,Meta Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-11-12,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-11-12,Meta Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-12,Organic,Android,one_time_purchase,3,2797,0,2797
+2026-11-12,Organic,Android,subscription_initial,2,1398,0,1398
+2026-11-12,Organic,Android,subscription_renewal,3,2097,0,2097
+2026-11-12,Organic,iOS,one_time_purchase,3,3897,0,3897
+2026-11-12,Organic,iOS,subscription_renewal,3,2997,0,2997
+2026-11-12,Referral,Android,subscription_initial,1,699,0,699
+2026-11-12,Referral,Android,subscription_renewal,3,2097,0,2097
+2026-11-12,TikTok Ads,Android,one_time_purchase,3,3097,0,3097
+2026-11-12,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-11-12,TikTok Ads,Android,subscription_renewal,1,699,0,699
+2026-11-12,TikTok Ads,iOS,one_time_purchase,2,2598,0,2598
+2026-11-13,Google Ads,Android,one_time_purchase,3,1197,0,1197
+2026-11-13,Google Ads,Android,subscription_initial,5,3495,0,3495
+2026-11-13,Google Ads,Android,subscription_renewal,4,2796,0,2796
+2026-11-13,Google Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-11-13,Google Ads,iOS,subscription_initial,5,4995,0,4995
+2026-11-13,Google Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-13,Meta Ads,Android,one_time_purchase,7,7193,499,6694
+2026-11-13,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-11-13,Meta Ads,Android,subscription_renewal,1,699,0,699
+2026-11-13,Meta Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-11-13,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-11-13,Organic,Android,subscription_renewal,8,5592,0,5592
+2026-11-13,Organic,iOS,one_time_purchase,3,1197,0,1197
+2026-11-13,Organic,iOS,subscription_initial,1,999,0,999
+2026-11-13,Referral,Android,one_time_purchase,1,1299,0,1299
+2026-11-13,Referral,Android,subscription_renewal,2,1398,0,1398
+2026-11-13,Referral,iOS,subscription_renewal,1,999,0,999
+2026-11-13,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-11-13,TikTok Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-13,TikTok Ads,iOS,one_time_purchase,1,199,0,199
+2026-11-14,Google Ads,Android,one_time_purchase,8,5792,0,5792
+2026-11-14,Google Ads,Android,subscription_initial,5,3495,0,3495
+2026-11-14,Google Ads,iOS,subscription_initial,2,1998,0,1998
+2026-11-14,Google Ads,iOS,subscription_renewal,3,2997,0,2997
+2026-11-14,Meta Ads,Android,one_time_purchase,2,1798,0,1798
+2026-11-14,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-11-14,Meta Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-14,Meta Ads,iOS,one_time_purchase,1,499,0,499
+2026-11-14,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-11-14,Meta Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-14,Organic,Android,one_time_purchase,2,398,0,398
+2026-11-14,Organic,Android,subscription_initial,2,1398,0,1398
+2026-11-14,Organic,Android,subscription_renewal,4,2796,699,2097
+2026-11-14,Organic,iOS,one_time_purchase,1,1299,0,1299
+2026-11-14,Referral,Android,one_time_purchase,1,1299,0,1299
+2026-11-14,Referral,Android,subscription_initial,4,2796,699,2097
+2026-11-14,Referral,iOS,one_time_purchase,1,1299,0,1299
+2026-11-14,Referral,iOS,subscription_initial,3,2997,0,2997
+2026-11-14,TikTok Ads,Android,one_time_purchase,5,3795,0,3795
+2026-11-14,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-11-14,TikTok Ads,Android,subscription_renewal,1,699,0,699
+2026-11-14,TikTok Ads,iOS,one_time_purchase,1,199,0,199
+2026-11-15,Google Ads,Android,one_time_purchase,6,3194,199,2995
+2026-11-15,Google Ads,Android,subscription_initial,1,699,0,699
+2026-11-15,Google Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-15,Google Ads,iOS,one_time_purchase,1,499,0,499
+2026-11-15,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-11-15,Google Ads,iOS,subscription_renewal,5,4995,0,4995
+2026-11-15,Meta Ads,Android,one_time_purchase,6,5094,0,5094
+2026-11-15,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-11-15,Meta Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-15,Meta Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-11-15,Meta Ads,iOS,subscription_renewal,4,3996,0,3996
+2026-11-15,Organic,Android,one_time_purchase,4,2796,0,2796
+2026-11-15,Organic,Android,subscription_initial,2,1398,0,1398
+2026-11-15,Organic,Android,subscription_renewal,3,2097,0,2097
+2026-11-15,Organic,iOS,one_time_purchase,2,998,0,998
+2026-11-15,Organic,iOS,subscription_initial,1,999,0,999
+2026-11-15,Organic,iOS,subscription_renewal,2,1998,0,1998
+2026-11-15,Referral,Android,one_time_purchase,1,499,0,499
+2026-11-15,Referral,Android,subscription_renewal,2,1398,0,1398
+2026-11-15,Referral,iOS,one_time_purchase,2,998,0,998
+2026-11-15,TikTok Ads,Android,one_time_purchase,2,1798,0,1798
+2026-11-15,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-11-15,TikTok Ads,iOS,one_time_purchase,4,1696,0,1696
+2026-11-15,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-11-15,TikTok Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-16,Google Ads,Android,one_time_purchase,2,2598,0,2598
+2026-11-16,Google Ads,Android,subscription_initial,3,2097,0,2097
+2026-11-16,Google Ads,Android,subscription_renewal,5,3495,0,3495
+2026-11-16,Google Ads,iOS,one_time_purchase,1,499,0,499
+2026-11-16,Google Ads,iOS,subscription_initial,2,1998,999,999
+2026-11-16,Google Ads,iOS,subscription_renewal,5,4995,0,4995
+2026-11-16,Meta Ads,Android,one_time_purchase,1,499,0,499
+2026-11-16,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-11-16,Meta Ads,iOS,one_time_purchase,2,698,0,698
+2026-11-16,Meta Ads,iOS,subscription_renewal,2,1998,0,1998
+2026-11-16,Organic,Android,one_time_purchase,2,1798,0,1798
+2026-11-16,Organic,Android,subscription_initial,2,1398,0,1398
+2026-11-16,Organic,Android,subscription_renewal,4,2796,0,2796
+2026-11-16,Organic,iOS,subscription_initial,1,999,0,999
+2026-11-16,Organic,iOS,subscription_renewal,1,999,0,999
+2026-11-16,Referral,Android,one_time_purchase,2,1498,0,1498
+2026-11-16,Referral,Android,subscription_initial,1,699,699,0
+2026-11-16,Referral,iOS,one_time_purchase,1,499,0,499
+2026-11-16,TikTok Ads,Android,one_time_purchase,1,1299,0,1299
+2026-11-16,TikTok Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-11-16,TikTok Ads,iOS,subscription_renewal,2,1998,0,1998
+2026-11-17,Google Ads,Android,one_time_purchase,3,2797,0,2797
+2026-11-17,Google Ads,Android,subscription_initial,2,1398,0,1398
+2026-11-17,Google Ads,Android,subscription_renewal,1,699,0,699
+2026-11-17,Google Ads,iOS,one_time_purchase,2,398,0,398
+2026-11-17,Google Ads,iOS,subscription_initial,2,1998,0,1998
+2026-11-17,Google Ads,iOS,subscription_renewal,4,3996,0,3996
+2026-11-17,Meta Ads,Android,one_time_purchase,3,897,0,897
+2026-11-17,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-11-17,Meta Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-11-17,Meta Ads,iOS,subscription_initial,2,1998,0,1998
+2026-11-17,Meta Ads,iOS,subscription_renewal,2,1998,999,999
+2026-11-17,Organic,Android,one_time_purchase,1,1299,0,1299
+2026-11-17,Organic,Android,subscription_initial,1,699,0,699
+2026-11-17,Organic,Android,subscription_renewal,3,2097,0,2097
+2026-11-17,Organic,iOS,subscription_renewal,3,2997,0,2997
+2026-11-17,Referral,Android,one_time_purchase,1,499,0,499
+2026-11-17,Referral,Android,subscription_initial,2,1398,0,1398
+2026-11-17,Referral,Android,subscription_renewal,2,1398,0,1398
+2026-11-17,Referral,iOS,subscription_initial,1,999,0,999
+2026-11-17,Referral,iOS,subscription_renewal,2,1998,0,1998
+2026-11-17,TikTok Ads,Android,one_time_purchase,3,897,0,897
+2026-11-17,TikTok Ads,Android,subscription_renewal,3,2097,0,2097
+2026-11-17,TikTok Ads,iOS,one_time_purchase,3,3097,0,3097
+2026-11-17,TikTok Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-18,Google Ads,Android,one_time_purchase,2,2598,0,2598
+2026-11-18,Google Ads,Android,subscription_initial,1,699,0,699
+2026-11-18,Google Ads,Android,subscription_renewal,3,2097,0,2097
+2026-11-18,Google Ads,iOS,one_time_purchase,1,499,0,499
+2026-11-18,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-11-18,Google Ads,iOS,subscription_renewal,3,2997,0,2997
+2026-11-18,Meta Ads,Android,one_time_purchase,2,1498,0,1498
+2026-11-18,Meta Ads,Android,subscription_initial,4,2796,0,2796
+2026-11-18,Meta Ads,Android,subscription_renewal,1,699,0,699
+2026-11-18,Meta Ads,iOS,subscription_renewal,4,3996,0,3996
+2026-11-18,Organic,Android,one_time_purchase,2,698,0,698
+2026-11-18,Organic,Android,subscription_initial,2,1398,0,1398
+2026-11-18,Organic,Android,subscription_renewal,2,1398,0,1398
+2026-11-18,Organic,iOS,one_time_purchase,1,1299,0,1299
+2026-11-18,Organic,iOS,subscription_initial,2,1998,0,1998
+2026-11-18,Organic,iOS,subscription_renewal,1,999,0,999
+2026-11-18,Referral,Android,one_time_purchase,1,1299,0,1299
+2026-11-18,Referral,Android,subscription_renewal,1,699,0,699
+2026-11-18,TikTok Ads,Android,one_time_purchase,5,4095,0,4095
+2026-11-18,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-11-18,TikTok Ads,Android,subscription_renewal,1,699,0,699
+2026-11-18,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-11-18,TikTok Ads,iOS,subscription_renewal,1,999,999,0
+2026-11-19,Google Ads,Android,one_time_purchase,9,7091,0,7091
+2026-11-19,Google Ads,Android,subscription_initial,3,2097,0,2097
+2026-11-19,Google Ads,Android,subscription_renewal,4,2796,0,2796
+2026-11-19,Google Ads,iOS,one_time_purchase,2,1798,0,1798
+2026-11-19,Google Ads,iOS,subscription_renewal,5,4995,0,4995
+2026-11-19,Meta Ads,Android,one_time_purchase,2,1798,0,1798
+2026-11-19,Meta Ads,Android,subscription_initial,3,2097,0,2097
+2026-11-19,Meta Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-19,Meta Ads,iOS,one_time_purchase,1,199,0,199
+2026-11-19,Meta Ads,iOS,subscription_initial,3,2997,0,2997
+2026-11-19,Meta Ads,iOS,subscription_renewal,3,2997,999,1998
+2026-11-19,Organic,Android,one_time_purchase,3,1697,0,1697
+2026-11-19,Organic,Android,subscription_initial,1,699,0,699
+2026-11-19,Organic,Android,subscription_renewal,3,2097,0,2097
+2026-11-19,Organic,iOS,one_time_purchase,4,3596,0,3596
+2026-11-19,Organic,iOS,subscription_initial,1,999,0,999
+2026-11-19,Referral,Android,subscription_renewal,2,1398,0,1398
+2026-11-19,Referral,iOS,one_time_purchase,1,199,0,199
+2026-11-19,Referral,iOS,subscription_initial,1,999,0,999
+2026-11-19,Referral,iOS,subscription_renewal,2,1998,0,1998
+2026-11-19,TikTok Ads,Android,one_time_purchase,3,1497,0,1497
+2026-11-19,TikTok Ads,Android,subscription_initial,2,1398,699,699
+2026-11-19,TikTok Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-19,TikTok Ads,iOS,one_time_purchase,4,3296,0,3296
+2026-11-20,Google Ads,Android,one_time_purchase,4,4096,0,4096
+2026-11-20,Google Ads,Android,subscription_initial,6,4194,0,4194
+2026-11-20,Google Ads,Android,subscription_renewal,4,2796,699,2097
+2026-11-20,Google Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-11-20,Google Ads,iOS,subscription_initial,2,1998,0,1998
+2026-11-20,Meta Ads,Android,subscription_initial,5,3495,0,3495
+2026-11-20,Meta Ads,Android,subscription_renewal,4,2796,0,2796
+2026-11-20,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-11-20,Meta Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-20,Organic,Android,one_time_purchase,3,1697,0,1697
+2026-11-20,Organic,Android,subscription_initial,2,1398,0,1398
+2026-11-20,Organic,Android,subscription_renewal,1,699,0,699
+2026-11-20,Organic,iOS,one_time_purchase,2,1798,0,1798
+2026-11-20,Organic,iOS,subscription_initial,3,2997,0,2997
+2026-11-20,Referral,Android,subscription_renewal,2,1398,0,1398
+2026-11-20,TikTok Ads,Android,one_time_purchase,6,3694,0,3694
+2026-11-20,TikTok Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-20,TikTok Ads,iOS,one_time_purchase,3,2797,0,2797
+2026-11-20,TikTok Ads,iOS,subscription_initial,2,1998,0,1998
+2026-11-20,TikTok Ads,iOS,subscription_renewal,2,1998,0,1998
+2026-11-21,Google Ads,Android,one_time_purchase,4,3296,0,3296
+2026-11-21,Google Ads,Android,subscription_initial,1,699,0,699
+2026-11-21,Google Ads,Android,subscription_renewal,8,5592,1398,4194
+2026-11-21,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-11-21,Google Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-21,Meta Ads,Android,one_time_purchase,2,1498,0,1498
+2026-11-21,Meta Ads,Android,subscription_initial,3,2097,0,2097
+2026-11-21,Meta Ads,Android,subscription_renewal,4,2796,699,2097
+2026-11-21,Meta Ads,iOS,one_time_purchase,1,499,0,499
+2026-11-21,Meta Ads,iOS,subscription_initial,4,3996,0,3996
+2026-11-21,Meta Ads,iOS,subscription_renewal,4,3996,0,3996
+2026-11-21,Organic,Android,one_time_purchase,1,1299,0,1299
+2026-11-21,Organic,Android,subscription_initial,2,1398,0,1398
+2026-11-21,Organic,Android,subscription_renewal,5,3495,0,3495
+2026-11-21,Organic,iOS,one_time_purchase,3,2797,0,2797
+2026-11-21,Organic,iOS,subscription_initial,1,999,999,0
+2026-11-21,Organic,iOS,subscription_renewal,3,2997,0,2997
+2026-11-21,Referral,Android,one_time_purchase,1,1299,0,1299
+2026-11-21,Referral,Android,subscription_initial,1,699,0,699
+2026-11-21,Referral,iOS,subscription_renewal,2,1998,0,1998
+2026-11-21,TikTok Ads,Android,one_time_purchase,1,1299,0,1299
+2026-11-21,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-11-21,TikTok Ads,Android,subscription_renewal,1,699,0,699
+2026-11-21,TikTok Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-11-21,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-11-21,TikTok Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-22,Google Ads,Android,one_time_purchase,6,2894,0,2894
+2026-11-22,Google Ads,Android,subscription_initial,4,2796,0,2796
+2026-11-22,Google Ads,Android,subscription_renewal,4,2796,0,2796
+2026-11-22,Google Ads,iOS,subscription_renewal,2,1998,0,1998
+2026-11-22,Meta Ads,Android,one_time_purchase,2,398,398,0
+2026-11-22,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-11-22,Meta Ads,Android,subscription_renewal,3,2097,0,2097
+2026-11-22,Meta Ads,iOS,subscription_initial,3,2997,0,2997
+2026-11-22,Organic,Android,one_time_purchase,1,1299,0,1299
+2026-11-22,Organic,Android,subscription_initial,4,2796,0,2796
+2026-11-22,Organic,Android,subscription_renewal,3,2097,699,1398
+2026-11-22,Organic,iOS,subscription_initial,2,1998,0,1998
+2026-11-22,Organic,iOS,subscription_renewal,3,2997,0,2997
+2026-11-22,Referral,Android,one_time_purchase,1,499,0,499
+2026-11-22,Referral,Android,subscription_initial,1,699,0,699
+2026-11-22,Referral,iOS,one_time_purchase,1,1299,0,1299
+2026-11-22,TikTok Ads,Android,one_time_purchase,4,3296,0,3296
+2026-11-22,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-11-22,TikTok Ads,Android,subscription_renewal,1,699,0,699
+2026-11-22,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-11-23,Google Ads,Android,subscription_initial,4,2796,699,2097
+2026-11-23,Google Ads,Android,subscription_renewal,4,2796,0,2796
+2026-11-23,Google Ads,iOS,one_time_purchase,2,998,0,998
+2026-11-23,Google Ads,iOS,subscription_initial,3,2997,0,2997
+2026-11-23,Google Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-23,Meta Ads,Android,one_time_purchase,4,4396,0,4396
+2026-11-23,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-11-23,Meta Ads,iOS,one_time_purchase,2,698,0,698
+2026-11-23,Meta Ads,iOS,subscription_renewal,3,2997,0,2997
+2026-11-23,Organic,Android,one_time_purchase,2,1498,0,1498
+2026-11-23,Organic,Android,subscription_renewal,5,3495,0,3495
+2026-11-23,Organic,iOS,subscription_initial,3,2997,999,1998
+2026-11-23,Organic,iOS,subscription_renewal,2,1998,0,1998
+2026-11-23,Referral,Android,one_time_purchase,2,398,0,398
+2026-11-23,Referral,Android,subscription_initial,1,699,0,699
+2026-11-23,Referral,Android,subscription_renewal,1,699,0,699
+2026-11-23,Referral,iOS,subscription_renewal,1,999,0,999
+2026-11-23,TikTok Ads,Android,one_time_purchase,3,897,0,897
+2026-11-23,TikTok Ads,Android,subscription_initial,2,1398,0,1398
+2026-11-23,TikTok Ads,iOS,one_time_purchase,2,698,0,698
+2026-11-23,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-11-23,TikTok Ads,iOS,subscription_renewal,1,999,999,0
+2026-11-24,Google Ads,Android,one_time_purchase,2,698,0,698
+2026-11-24,Google Ads,Android,subscription_initial,2,1398,0,1398
+2026-11-24,Google Ads,Android,subscription_renewal,4,2796,0,2796
+2026-11-24,Google Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-11-24,Google Ads,iOS,subscription_initial,3,2997,0,2997
+2026-11-24,Meta Ads,Android,one_time_purchase,3,1997,0,1997
+2026-11-24,Meta Ads,Android,subscription_initial,2,1398,0,1398
+2026-11-24,Meta Ads,Android,subscription_renewal,1,699,0,699
+2026-11-24,Meta Ads,iOS,one_time_purchase,3,1497,0,1497
+2026-11-24,Meta Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-24,Organic,Android,one_time_purchase,4,4396,0,4396
+2026-11-24,Organic,Android,subscription_initial,3,2097,0,2097
+2026-11-24,Organic,Android,subscription_renewal,2,1398,0,1398
+2026-11-24,Organic,iOS,one_time_purchase,2,1498,0,1498
+2026-11-24,Organic,iOS,subscription_initial,1,999,0,999
+2026-11-24,Organic,iOS,subscription_renewal,1,999,0,999
+2026-11-24,Referral,Android,one_time_purchase,2,398,0,398
+2026-11-24,Referral,Android,subscription_renewal,2,1398,0,1398
+2026-11-24,Referral,iOS,subscription_initial,1,999,0,999
+2026-11-24,TikTok Ads,Android,one_time_purchase,5,3795,0,3795
+2026-11-24,TikTok Ads,Android,subscription_renewal,2,1398,699,699
+2026-11-24,TikTok Ads,iOS,one_time_purchase,4,3296,0,3296
+2026-11-24,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-11-24,TikTok Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-25,Google Ads,Android,subscription_initial,3,2097,0,2097
+2026-11-25,Google Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-25,Google Ads,iOS,subscription_initial,5,4995,0,4995
+2026-11-25,Meta Ads,Android,subscription_initial,1,699,0,699
+2026-11-25,Meta Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-25,Meta Ads,iOS,one_time_purchase,3,1997,0,1997
+2026-11-25,Meta Ads,iOS,subscription_initial,2,1998,0,1998
+2026-11-25,Organic,Android,one_time_purchase,2,698,0,698
+2026-11-25,Organic,Android,subscription_initial,2,1398,0,1398
+2026-11-25,Organic,Android,subscription_renewal,5,3495,0,3495
+2026-11-25,Organic,iOS,subscription_initial,1,999,0,999
+2026-11-25,Organic,iOS,subscription_renewal,2,1998,0,1998
+2026-11-25,Referral,Android,one_time_purchase,2,2598,0,2598
+2026-11-25,Referral,Android,subscription_initial,3,2097,699,1398
+2026-11-25,Referral,iOS,subscription_renewal,2,1998,0,1998
+2026-11-25,TikTok Ads,Android,one_time_purchase,5,2195,0,2195
+2026-11-25,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-11-25,TikTok Ads,Android,subscription_renewal,3,2097,699,1398
+2026-11-26,Google Ads,Android,one_time_purchase,4,3596,0,3596
+2026-11-26,Google Ads,Android,subscription_initial,4,2796,0,2796
+2026-11-26,Google Ads,Android,subscription_renewal,6,4194,0,4194
+2026-11-26,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-11-26,Google Ads,iOS,subscription_renewal,2,1998,0,1998
+2026-11-26,Meta Ads,Android,subscription_renewal,1,699,0,699
+2026-11-26,Meta Ads,iOS,one_time_purchase,2,1498,199,1299
+2026-11-26,Meta Ads,iOS,subscription_initial,4,3996,999,2997
+2026-11-26,Organic,Android,one_time_purchase,1,1299,0,1299
+2026-11-26,Organic,Android,subscription_initial,3,2097,0,2097
+2026-11-26,Organic,Android,subscription_renewal,1,699,0,699
+2026-11-26,Organic,iOS,one_time_purchase,2,1498,0,1498
+2026-11-26,Organic,iOS,subscription_initial,5,4995,0,4995
+2026-11-26,Referral,Android,one_time_purchase,1,1299,0,1299
+2026-11-26,Referral,Android,subscription_initial,3,2097,0,2097
+2026-11-26,Referral,Android,subscription_renewal,1,699,0,699
+2026-11-26,Referral,iOS,one_time_purchase,2,398,0,398
+2026-11-26,Referral,iOS,subscription_renewal,1,999,0,999
+2026-11-26,TikTok Ads,Android,one_time_purchase,3,1997,0,1997
+2026-11-26,TikTok Ads,Android,subscription_initial,3,2097,0,2097
+2026-11-26,TikTok Ads,Android,subscription_renewal,1,699,0,699
+2026-11-26,TikTok Ads,iOS,one_time_purchase,1,199,0,199
+2026-11-26,TikTok Ads,iOS,subscription_initial,1,999,0,999
+2026-11-26,TikTok Ads,iOS,subscription_renewal,3,2997,0,2997
+2026-11-27,Google Ads,Android,one_time_purchase,7,6693,1299,5394
+2026-11-27,Google Ads,Android,subscription_initial,3,2097,0,2097
+2026-11-27,Google Ads,Android,subscription_renewal,1,699,0,699
+2026-11-27,Google Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-11-27,Meta Ads,Android,one_time_purchase,2,1498,0,1498
+2026-11-27,Meta Ads,Android,subscription_initial,4,2796,0,2796
+2026-11-27,Meta Ads,Android,subscription_renewal,2,1398,699,699
+2026-11-27,Meta Ads,iOS,one_time_purchase,1,199,0,199
+2026-11-27,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-11-27,Meta Ads,iOS,subscription_renewal,3,2997,0,2997
+2026-11-27,Organic,Android,one_time_purchase,1,1299,0,1299
+2026-11-27,Organic,Android,subscription_initial,1,699,0,699
+2026-11-27,Organic,Android,subscription_renewal,5,3495,0,3495
+2026-11-27,Organic,iOS,one_time_purchase,3,1697,0,1697
+2026-11-27,Organic,iOS,subscription_initial,1,999,0,999
+2026-11-27,Organic,iOS,subscription_renewal,3,2997,0,2997
+2026-11-27,Referral,Android,one_time_purchase,2,1498,0,1498
+2026-11-27,Referral,Android,subscription_renewal,2,1398,0,1398
+2026-11-27,TikTok Ads,Android,one_time_purchase,5,4595,0,4595
+2026-11-27,TikTok Ads,iOS,one_time_purchase,1,499,0,499
+2026-11-27,TikTok Ads,iOS,subscription_initial,2,1998,0,1998
+2026-11-28,Google Ads,Android,one_time_purchase,2,698,0,698
+2026-11-28,Google Ads,Android,subscription_initial,1,699,0,699
+2026-11-28,Google Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-28,Google Ads,iOS,one_time_purchase,1,199,0,199
+2026-11-28,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-11-28,Google Ads,iOS,subscription_renewal,2,1998,999,999
+2026-11-28,Meta Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-28,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-11-28,Meta Ads,iOS,subscription_renewal,2,1998,0,1998
+2026-11-28,Organic,Android,one_time_purchase,1,199,0,199
+2026-11-28,Organic,Android,subscription_initial,3,2097,699,1398
+2026-11-28,Organic,Android,subscription_renewal,4,2796,699,2097
+2026-11-28,Organic,iOS,one_time_purchase,1,1299,0,1299
+2026-11-28,Organic,iOS,subscription_initial,2,1998,0,1998
+2026-11-28,Referral,Android,one_time_purchase,2,1498,0,1498
+2026-11-28,Referral,Android,subscription_initial,1,699,0,699
+2026-11-28,Referral,Android,subscription_renewal,1,699,0,699
+2026-11-28,Referral,iOS,one_time_purchase,2,1798,0,1798
+2026-11-28,Referral,iOS,subscription_renewal,1,999,0,999
+2026-11-28,TikTok Ads,Android,one_time_purchase,2,698,0,698
+2026-11-28,TikTok Ads,Android,subscription_renewal,1,699,0,699
+2026-11-28,TikTok Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-11-28,TikTok Ads,iOS,subscription_renewal,3,2997,0,2997
+2026-11-29,Google Ads,Android,one_time_purchase,3,1997,0,1997
+2026-11-29,Google Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-29,Google Ads,iOS,one_time_purchase,1,199,0,199
+2026-11-29,Google Ads,iOS,subscription_initial,3,2997,999,1998
+2026-11-29,Google Ads,iOS,subscription_renewal,2,1998,0,1998
+2026-11-29,Meta Ads,Android,one_time_purchase,1,1299,0,1299
+2026-11-29,Meta Ads,Android,subscription_initial,3,2097,0,2097
+2026-11-29,Meta Ads,Android,subscription_renewal,4,2796,0,2796
+2026-11-29,Meta Ads,iOS,one_time_purchase,1,499,0,499
+2026-11-29,Meta Ads,iOS,subscription_initial,1,999,0,999
+2026-11-29,Organic,Android,one_time_purchase,4,3296,0,3296
+2026-11-29,Organic,Android,subscription_initial,4,2796,0,2796
+2026-11-29,Organic,Android,subscription_renewal,1,699,0,699
+2026-11-29,Organic,iOS,one_time_purchase,1,1299,0,1299
+2026-11-29,Organic,iOS,subscription_renewal,2,1998,0,1998
+2026-11-29,Referral,Android,one_time_purchase,2,2598,0,2598
+2026-11-29,Referral,iOS,subscription_initial,1,999,0,999
+2026-11-29,Referral,iOS,subscription_renewal,2,1998,0,1998
+2026-11-29,TikTok Ads,Android,one_time_purchase,3,3897,0,3897
+2026-11-29,TikTok Ads,iOS,one_time_purchase,5,3795,0,3795
+2026-11-30,Google Ads,Android,one_time_purchase,4,2196,0,2196
+2026-11-30,Google Ads,Android,subscription_initial,5,3495,0,3495
+2026-11-30,Google Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-30,Google Ads,iOS,one_time_purchase,1,1299,0,1299
+2026-11-30,Google Ads,iOS,subscription_initial,1,999,0,999
+2026-11-30,Google Ads,iOS,subscription_renewal,1,999,0,999
+2026-11-30,Meta Ads,Android,one_time_purchase,1,199,0,199
+2026-11-30,Meta Ads,Android,subscription_initial,3,2097,0,2097
+2026-11-30,Meta Ads,Android,subscription_renewal,2,1398,0,1398
+2026-11-30,Meta Ads,iOS,one_time_purchase,2,1798,0,1798
+2026-11-30,Meta Ads,iOS,subscription_renewal,2,1998,0,1998
+2026-11-30,Organic,Android,subscription_initial,1,699,0,699
+2026-11-30,Organic,Android,subscription_renewal,4,2796,0,2796
+2026-11-30,Organic,iOS,subscription_initial,2,1998,0,1998
+2026-11-30,Organic,iOS,subscription_renewal,2,1998,0,1998
+2026-11-30,Referral,Android,one_time_purchase,4,2496,0,2496
+2026-11-30,Referral,Android,subscription_initial,2,1398,0,1398
+2026-11-30,Referral,Android,subscription_renewal,4,2796,0,2796
+2026-11-30,Referral,iOS,subscription_renewal,1,999,0,999
+2026-11-30,TikTok Ads,Android,one_time_purchase,2,398,0,398
+2026-11-30,TikTok Ads,Android,subscription_initial,1,699,0,699
+2026-11-30,TikTok Ads,Android,subscription_renewal,3,2097,0,2097
+2026-11-30,TikTok Ads,iOS,one_time_purchase,4,1896,0,1896
+2026-11-30,TikTok Ads,iOS,subscription_renewal,3,2997,0,2997

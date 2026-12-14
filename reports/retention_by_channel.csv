@@ -1,0 +1,16 @@
+channel_name,age_day,eligible_users,retained_users,retention_pct
+Google Ads,1,2358,1124,47.67
+Google Ads,7,2166,533,24.61
+Google Ads,30,1498,214,14.29
+Meta Ads,1,2471,1049,42.45
+Meta Ads,7,2289,546,23.85
+Meta Ads,30,1594,203,12.74
+Organic,1,1694,941,55.55
+Organic,7,1567,475,30.31
+Organic,30,1117,171,15.31
+Referral,1,773,445,57.57
+Referral,7,719,200,27.82
+Referral,30,489,70,14.31
+TikTok Ads,1,2923,845,28.91
+TikTok Ads,7,2718,454,16.7
+TikTok Ads,30,1896,159,8.39

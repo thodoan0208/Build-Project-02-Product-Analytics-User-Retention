@@ -1,0 +1,15 @@
+digraph G {
+ graph [rankdir=TB,bgcolor="white",pad=.3,nodesep=.35,ranksep=.5,label="Product analytics & retention | data architecture",labelloc=t,fontname="Arial",fontsize=20];
+ node [shape=box,style="rounded,filled",fillcolor="#E5EEF8",color="#6E8AA5",fontname="Arial",fontsize=11,margin=".15,.12"];
+ edge [color="#718AA4",arrowsize=.7];
+ {rank=same; ga4 [label="GA4-style app events\nFlat synthetic event stream"]; ads [label="Multi-channel acquisition\nDaily media spend & installs"]; billing [label="Billing + e-commerce\nSubscription terms & transactions"];}
+ ga4 -> ingest; ads -> ingest; billing -> ingest;
+ ingest [label="Python seed-42 generator\nUTC + integer USD cents"];
+ ingest -> warehouse;
+ warehouse [label="Conformed warehouse\nSQLite executed | BigQuery GoogleSQL optional"];
+ warehouse -> validation; warehouse -> mart;
+ validation [label="18 automated quality checks",fillcolor="#DCEFE6"]; validation -> mart [style=dashed];
+ mart [label="Separate marts by grain\nInstall cohort • activity date • revenue date • MRR snapshot"];
+ mart -> bi; mart -> analysis;
+ {rank=same; bi [label="Power BI build specification\n3 pages + DAX",fillcolor="#DCEFE6"]; analysis [label="Python + Colab\nFunnel • exact-day retention • growth insights",fillcolor="#DCEFE6"];}
+}

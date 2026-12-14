@@ -1,0 +1,8 @@
+digraph G {
+ graph [rankdir=LR,bgcolor="white",pad=.25,label="Conformed product warehouse | logical relationships",labelloc=t,fontname="Arial",fontsize=17];
+ node [shape=box,style="rounded,filled",fillcolor="#E6EFF9",fontname="Arial",fontsize=11];
+ edge [color="#7891AA",arrowsize=.6];
+ date [label="dim_date\nPK date_key"]; channel [label="dim_channel\nPK channel_id"]; campaign [label="dim_campaign\nPK campaign_id"]; usr [label="dim_user\nPK user_id\nInstall date / campaign / platform"];
+ ads [label="fact_ads_daily\nPK date + campaign",fillcolor="#D9EDE5"]; ev [label="fact_events\nPK event_id",fillcolor="#D9EDE5"]; sub [label="fact_subscriptions\nPK subscription_id\nUnique user_id",fillcolor="#D9EDE5"]; tx [label="fact_transactions\nPK transaction_id",fillcolor="#D9EDE5"];
+ channel -> campaign; campaign -> ads; campaign -> usr; date -> ads; date -> usr; date -> ev; date -> sub; date -> tx; usr -> ev; usr -> sub; usr -> tx; sub -> tx [style=dashed,label="0 or 1"];
+}

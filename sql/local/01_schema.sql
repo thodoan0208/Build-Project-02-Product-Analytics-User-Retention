@@ -1,0 +1,11 @@
+PRAGMA foreign_keys=ON;
+CREATE TABLE dim_date(date_key TEXT PRIMARY KEY, month TEXT NOT NULL);
+CREATE TABLE dim_channel(channel_id INTEGER PRIMARY KEY, channel_name TEXT UNIQUE NOT NULL, is_paid INTEGER CHECK(is_paid IN (0,1)));
+CREATE TABLE dim_campaign(campaign_id INTEGER PRIMARY KEY, channel_id INTEGER REFERENCES dim_channel NOT NULL, campaign_name TEXT UNIQUE NOT NULL);
+CREATE TABLE dim_user(user_id INTEGER PRIMARY KEY, install_date TEXT REFERENCES dim_date NOT NULL, campaign_id INTEGER REFERENCES dim_campaign NOT NULL, platform TEXT NOT NULL, country TEXT NOT NULL);
+CREATE TABLE fact_ads_daily(date_key TEXT REFERENCES dim_date NOT NULL,campaign_id INTEGER REFERENCES dim_campaign NOT NULL,impressions INTEGER CHECK(impressions>=0),clicks INTEGER CHECK(clicks BETWEEN 0 AND impressions),spend_cents INTEGER CHECK(spend_cents>=0),PRIMARY KEY(date_key,campaign_id));
+CREATE TABLE fact_events(event_id INTEGER PRIMARY KEY,user_id INTEGER REFERENCES dim_user NOT NULL,event_date TEXT REFERENCES dim_date NOT NULL,event_timestamp INTEGER NOT NULL,event_name TEXT NOT NULL,session_id INTEGER NOT NULL);
+CREATE TABLE fact_subscriptions(subscription_id INTEGER PRIMARY KEY,user_id INTEGER REFERENCES dim_user UNIQUE NOT NULL,start_date TEXT REFERENCES dim_date NOT NULL,end_date_exclusive TEXT NOT NULL,monthly_price_cents INTEGER CHECK(monthly_price_cents>0),CHECK(end_date_exclusive>start_date));
+CREATE TABLE fact_transactions(transaction_id INTEGER PRIMARY KEY,user_id INTEGER REFERENCES dim_user NOT NULL,transaction_date TEXT REFERENCES dim_date NOT NULL,transaction_type TEXT NOT NULL,subscription_id INTEGER NOT NULL,gross_cents INTEGER CHECK(gross_cents>0),refund_cents INTEGER CHECK(refund_cents BETWEEN 0 AND gross_cents));
+CREATE INDEX ix_events_user_day ON fact_events(user_id,event_date,event_name);
+CREATE INDEX ix_tx_user ON fact_transactions(user_id,transaction_date);

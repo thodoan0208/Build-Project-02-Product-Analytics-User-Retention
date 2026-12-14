@@ -1,0 +1,54 @@
+{
+  "dim_channel": {
+    "channel_id": "INT64",
+    "channel_name": "STRING",
+    "is_paid": "INT64"
+  },
+  "dim_user": {
+    "user_id": "INT64",
+    "install_date": "STRING",
+    "campaign_id": "INT64",
+    "platform": "STRING",
+    "country": "STRING"
+  },
+  "fact_ads_daily": {
+    "date_key": "STRING",
+    "campaign_id": "INT64",
+    "impressions": "INT64",
+    "clicks": "INT64",
+    "spend_cents": "INT64"
+  },
+  "fact_transactions": {
+    "transaction_id": "INT64",
+    "user_id": "INT64",
+    "transaction_date": "STRING",
+    "transaction_type": "STRING",
+    "subscription_id": "INT64",
+    "gross_cents": "INT64",
+    "refund_cents": "INT64"
+  },
+  "fact_subscriptions": {
+    "subscription_id": "INT64",
+    "user_id": "INT64",
+    "start_date": "STRING",
+    "end_date_exclusive": "STRING",
+    "monthly_price_cents": "INT64"
+  },
+  "dim_campaign": {
+    "campaign_id": "INT64",
+    "channel_id": "INT64",
+    "campaign_name": "STRING"
+  },
+  "fact_events": {
+    "event_id": "INT64",
+    "user_id": "INT64",
+    "event_date": "STRING",
+    "event_timestamp": "INT64",
+    "event_name": "STRING",
+    "session_id": "INT64"
+  },
+  "dim_date": {
+    "date_key": "STRING",
+    "month": "STRING"
+  }
+}

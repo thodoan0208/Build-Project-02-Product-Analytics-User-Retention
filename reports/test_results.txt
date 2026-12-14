@@ -1,0 +1,23 @@
+test_event_time (tests.test_quality.Quality.test_event_time) ... ok
+test_first_open (tests.test_quality.Quality.test_first_open) ... ok
+test_fk (tests.test_quality.Quality.test_fk) ... ok
+test_initial_payment (tests.test_quality.Quality.test_initial_payment) ... ok
+test_install_count (tests.test_quality.Quality.test_install_count) ... ok
+test_mature_funnel (tests.test_quality.Quality.test_mature_funnel) ... ok
+test_milestones (tests.test_quality.Quality.test_milestones) ... ok
+test_mrr (tests.test_quality.Quality.test_mrr) ... ok
+test_paid_coverage (tests.test_quality.Quality.test_paid_coverage) ... ok
+test_payment_link (tests.test_quality.Quality.test_payment_link) ... ok
+test_queries (tests.test_quality.Quality.test_queries) ... ok
+test_retention_bounds (tests.test_quality.Quality.test_retention_bounds) ... ok
+test_retention_eligibility (tests.test_quality.Quality.test_retention_eligibility) ... ok
+test_retention_independent (tests.test_quality.Quality.test_retention_independent) ... ok
+test_revenue (tests.test_quality.Quality.test_revenue) ... ok
+test_spend (tests.test_quality.Quality.test_spend) ... ok
+test_spine (tests.test_quality.Quality.test_spine) ... ok
+test_unique_sessions (tests.test_quality.Quality.test_unique_sessions) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 3.856s
+
+OK

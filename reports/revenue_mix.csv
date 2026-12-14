@@ -1,0 +1,9 @@
+month,transaction_type,transactions,net_revenue_usd
+2026-09,one_time_purchase,183,1089.25
+2026-09,subscription_initial,310,2432.01
+2026-10,one_time_purchase,439,2921.83
+2026-10,subscription_initial,417,3279.96
+2026-10,subscription_renewal,246,1910.64
+2026-11,one_time_purchase,532,3759.82
+2026-11,subscription_initial,428,3312.93
+2026-11,subscription_renewal,492,3806.28

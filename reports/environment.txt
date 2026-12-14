@@ -1,0 +1,7 @@
+Python 3.12.16 SQLite 3.55.0
+numpy 2.3.5
+pandas 2.2.3
+matplotlib 3.10.8
+Three notebooks: code cells executed locally, not Colab UI.
+BigQuery deployment: plan-only path verified, no native cloud SQL executed.
+Power BI: DAX and layout not native runtime-tested.
