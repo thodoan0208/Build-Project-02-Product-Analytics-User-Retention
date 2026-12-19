@@ -1,5 +1,5 @@
 # Hướng dẫn Thơ thực hành Project 02 | Junior → Senior
-Mục tiêu: tận dụng SQL/DWH/MIS để chuyển sang Product & Growth Analytics, phù hợp JD Vulcan Labs. Dự án cá nhân giả lập, không phải dự án đã làm tại công ty.
+Mục tiêu: tận dụng SQL/DWH/MIS để chuyển sang Product & Growth Analytics.
 
 ## Buổi 1 (2h): hiểu mobile subscription business
 Đọc business_case.md, data_dictionary.md, kpi_definitions.md. Vẽ user journey First Open → Onboard → Activate → Trial → Paid → Renew. Phân biệt install và người dùng active; CPI, CAC, MRR và cash billings. Ví dụ: 100 installs, 60 onboard, 20 trial, 10 paid: onboarding 60%, trial→paid 50%; nếu 80 users đủ D7 và 20 quay lại đúng D7, retention 25%, không phải 20%. Nếu 10 active subscriptions $9.99 thì current MRR $99.90.
