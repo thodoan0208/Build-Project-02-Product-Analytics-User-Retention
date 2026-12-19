@@ -69,4 +69,4 @@ Three pages: Acquisition & Onboarding, Retention, Monetization & Activity. Impor
 - User must publish the repository themselves; no GitHub upload performed.
 
 ## Learn and present
-[Vietnamese step-by-step learning guide](docs/learning_guide_vi.md). Demonstrate grain, clear KPI contracts, right-censoring, ordered funnels, nonadditive MRR, experiments and actionable insights; disclose simulated data.
+ Demonstrate grain, clear KPI contracts, right-censoring, ordered funnels, nonadditive MRR, experiments and actionable insights; disclose simulated data.
